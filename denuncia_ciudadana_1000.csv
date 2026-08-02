@@ -1,0 +1,1001 @@
+ID,FECHA,HORA,NOMBRE CIUDADANO,EDAD,ESTADO,MUNICIPIO,LONGITUD,LATITUD,DENUNCIA
+1,2025-11-24,03:01:47,Guzmán Pérez Francisco Carlos,70,Baja California,Ensenada,-116.625,31.8197,Portación ilegal de arma
+2,2025-11-05,00:35:12,Reyes Romero Leticia,51,Aguascalientes,Aguascalientes,-102.326,21.9112,Daño a propiedad ajena
+3,2025-06-24,08:09:13,Rodríguez Mendez Victoria Daniela,60,Estado de México,Nezahualcóyotl,-98.9662,19.4313,Robo a negocio
+4,2025-07-13,02:35:18,Moreno Salazar Claudia,40,Campeche,Carmen,-91.8486,18.6007,Fraude
+5,2025-02-10,07:55:06,Moreno Flores Ricardo,63,Puebla,Puebla,-98.2296,19.0124,Robo a casa habitación
+6,2025-11-24,03:01:47,Gómez Ramírez Miguel Ángel,65,Estado de México,Toluca,-99.6165,19.3003,Robo a negocio
+7,2025-10-30,13:02:01,Méndez García Arturo,56,Baja California,Tijuana,-117.017,32.521,Amenazas
+8,2025-08-03,07:28:37,Gómez Guzmán Enrique,45,Guanajuato,Celaya,-100.843,20.5061,Violencia intrafamiliar
+9,2025-02-22,02:24:06,Díaz Díaz Victoria Daniela,64,Michoacán,Uruapan,-102.019,19.4203,Homicidio
+10,2025-02-10,17:18:53,Ríos Velázquez Marisol,30,Estado de México,Nezahualcóyotl,-98.9934,19.3859,Acoso
+11,2025-05-18,08:50:52,Romero Medina Leticia,71,Baja California,Mexicali,-115.467,32.6517,Defraudación fiscal
+12,2025-01-29,09:21:40,Ortiz Cruz Lilia,23,Guanajuato,Celaya,-100.811,20.5401,Defraudación fiscal
+13,2025-05-14,02:40:48,Martínez Torres Carlos,26,Chihuahua,Juárez,-106.398,31.704,Homicidio
+14,2025-07-29,23:23:44,Sánchez Aguilar Ricardo,28,Sinaloa,Mazatlán,-106.452,23.2847,Extorsión
+15,2025-08-16,02:29:13,Soto Guerrero Martha,35,Estado de México,Nezahualcóyotl,-98.9324,19.4217,Robo a negocio
+16,2025-10-09,20:30:46,Moreno Martínez María Carmen,75,Baja California,Ensenada,-116.633,31.7852,Desaparición forzada
+17,2025-08-27,03:22:22,Cruz Castro María Carmen,61,Sinaloa,Mazatlán,-106.402,23.2384,Extorsión
+18,2025-03-01,01:21:28,López Morales Jorge,53,Guanajuato,Celaya,-100.844,20.5284,Extorsión
+19,2025-06-25,03:07:07,Gómez Morales Francisco Carlos,72,Estado de México,Nezahualcóyotl,-98.9482,19.4449,Defraudación fiscal
+20,2025-06-11,21:04:18,Ortíz Ortiz Manuel,32,Nuevo León,Monterrey,-100.329,25.6883,Robo a transeúnte
+21,2025-01-31,06:22:39,Martínez Sánchez Gabriel,60,Querétaro,Querétaro,-100.364,20.5691,Fraude
+22,2025-01-26,04:55:04,Díaz Castro Guillermo,59,San Luis Potosí,San Luis Potosí,-100.999,22.1834,Extorsión
+23,2025-02-18,18:29:40,Vázquez Ruiz María Carmen,47,Guanajuato,Celaya,-100.857,20.5645,Homicidio
+24,2025-05-18,17:39:10,Guzmán Ortiz Juan Carlos,41,Estado de México,Nezahualcóyotl,-98.9863,19.3905,Robo de vehículo
+25,2025-02-05,16:21:49,Romero Hernández Héctor,24,Veracruz,Xalapa,-96.9029,19.5779,Desaparición forzada
+26,2025-05-15,22:52:19,Ramos Morales Francisco Carlos,34,Chihuahua,Juárez,-106.398,31.6974,Fraude
+27,2025-02-23,02:44:46,Reyes Ramos Lilia,32,Puebla,Puebla,-98.2707,19.0069,Robo a casa habitación
+28,2025-07-28,01:21:26,Cárdenas Gómez Alejandro,77,Jalisco,Puerto Vallarta,-105.241,20.6738,Extorsión
+29,2025-10-18,09:20:13,Ramírez Ortega Alejandro,59,Estado de México,Toluca,-99.6464,19.2891,Narcomenudeo
+30,2025-05-08,01:29:10,Ortiz Estrada Elizabeth,66,Quintana Roo,Benito Juárez,-86.8407,21.1444,Toma de caseta
+31,2025-10-23,09:12:35,Ramos Jiménez Roberto,23,Guerrero,Acapulco de Juárez,-99.8516,16.8924,Secuestro
+32,2025-01-26,13:58:32,Moreno Salazar José Luis,39,Sonora,Cajeme,-109.914,27.4952,Robo de hidrocarburo
+33,2025-05-24,14:03:07,Ramírez Jiménez Raúl,46,Sonora,Hermosillo,-110.957,29.0831,Violencia intrafamiliar
+34,2025-08-16,21:05:42,Ortiz Sánchez Raúl,31,Jalisco,Puerto Vallarta,-105.215,20.6481,Toma de caseta
+35,2025-01-26,14:04:14,Cárdenas Ortega Victoria Daniela,44,Veracruz,Veracruz,-96.1136,19.1678,Portación ilegal de arma
+36,2025-04-20,06:17:10,Soto Estrada Alejandro,60,Michoacán,Morelia,-101.216,19.7042,Robo de hidrocarburo
+37,2025-01-20,18:24:08,Cárdenas Méndez Marisol,35,Jalisco,Guadalajara,-103.351,20.6698,Secuestro
+38,2025-07-06,13:30:17,Cárdenas Martínez Patricia,65,Chihuahua,Chihuahua,-106.126,28.6083,Amenazas
+39,2025-03-08,04:36:26,Romero Estrada Raúl,53,Baja California,Ensenada,-116.634,31.8601,Robo de vehículo
+40,2025-10-18,09:12:17,Sánchez Ortíz Alma Rosa,76,Estado de México,Naucalpan de Juárez,-99.2312,19.4674,Violencia intrafamiliar
+41,2025-04-24,06:52:58,Castillo Díaz Adriana,32,Baja California,Tijuana,-117.048,32.5309,Secuestro
+42,2025-02-05,08:22:41,Vargas Mendoza Leticia,25,Ciudad de México,Cuauhtémoc,-99.0869,19.4005,Secuestro
+43,2025-01-20,03:38:27,Díaz Jiménez Veronica,50,Estado de México,Naucalpan de Juárez,-99.2319,19.4671,Secuestro
+44,2025-01-23,22:27:00,Ramos Medina Eduardo,45,Estado de México,Nezahualcóyotl,-98.9241,19.4762,Violencia intrafamiliar
+45,2025-12-06,03:46:57,Vázquez Vargas Sonia,44,Guanajuato,León,-101.706,21.1152,Robo a casa habitación
+46,2025-04-09,13:42:24,Guerrero López Silvia,53,Baja California,Ensenada,-116.653,31.8001,Defraudación fiscal
+47,2025-11-07,20:20:29,Ortiz Ortiz Arturo,48,Puebla,Puebla,-98.2512,19.0283,Violencia intrafamiliar
+48,2025-02-17,07:43:19,Sánchez Martínez Francisco Carlos,20,Ciudad de México,Iztapalapa,-99.0511,19.4037,Robo a negocio
+49,2025-08-22,13:56:40,Castro Martínez Yolanda,43,Ciudad de México,Iztapalapa,-99.0434,19.3201,Fraude
+50,2025-08-06,07:11:51,Cárdenas Ramos Victoria Daniela,53,Ciudad de México,Iztapalapa,-99.1001,19.397,Robo a casa habitación
+51,2025-11-24,03:01:47,Cruz Medina Martha,61,Ciudad de México,Cuauhtémoc,-99.1489,19.4052,Portación ilegal de arma
+52,2025-02-17,06:14:32,Ibarra Pérez Gabriela Karla,55,Chihuahua,Chihuahua,-106.1792,28.6609,Amenazas
+53,2025-12-24,13:21:17,Gómez Ríos Enrique,42,Estado de México,Naucalpan de Juárez,-99.2525,19.4615,Acoso
+54,2025-01-23,23:29:34,Salazar López Teresa Regina,30,Estado de México,Nezahualcóyotl,-98.9972,19.3846,Defraudación fiscal
+55,2025-02-10,07:55:06,López Cruz Alejandro Gerardo,40,Guanajuato,Irapuato,-101.3239,20.6936,Robo a negocio
+56,2025-11-08,20:10:34,Medina Ramírez Jesús Iván,32,Oaxaca,Oaxaca de Juárez,-96.6985,17.0459,Daño a propiedad ajena
+57,2025-04-28,01:51:20,Morales Cruz Regina,74,Nuevo León,Monterrey,-100.3301,25.6513,Narcomenudeo
+58,2025-03-15,08:08:15,Navarro Gutiérrez César Óscar,41,Michoacán,Uruapan,-102.0689,19.4598,Toma de caseta
+59,2025-02-16,01:55:07,Gómez Vargas Rocío Marisol,42,Veracruz,Xalapa,-96.9172,19.5677,Acoso
+60,2025-10-11,00:43:46,Salazar Lara Manuel Mario,45,Puebla,Puebla,-98.1846,19.0254,Acoso
+61,2025-09-14,05:32:58,Moreno Vargas Juan Carlos,41,Puebla,Puebla,-98.2021,19.0339,Secuestro
+62,2025-01-01,19:20:31,Pérez Salazar Luis Miguel Ángel,33,Ciudad de México,Gustavo A. Madero,-99.134,19.5458,Toma de caseta
+63,2025-02-05,17:49:08,Flores Cervantes Pedro,51,Coahuila,Saltillo,-101.0088,25.4223,Robo de hidrocarburo
+64,2025-12-20,06:45:19,Morales Cervantes Gonzalo Guillermo,25,Michoacán,Morelia,-101.2162,19.678,Robo de hidrocarburo
+65,2025-04-28,18:14:00,Rodríguez Vega Marisol,75,Baja California,Mexicali,-115.5358,32.686,Homicidio
+66,2025-05-23,21:31:13,Gutiérrez Flores Alberto,69,Jalisco,Guadalajara,-103.3703,20.639,Robo de vehículo
+67,2025-07-01,13:26:29,Romero Lara Norma,64,Nuevo León,Guadalupe,-100.2424,25.706,Violencia intrafamiliar
+68,2025-04-08,17:28:08,González García Luis Arturo,46,Ciudad de México,Iztapalapa,-99.0478,19.3288,Robo de hidrocarburo
+69,2025-01-08,02:59:48,Medina Ramírez Alberto Eduardo,73,Veracruz,Veracruz,-96.1668,19.2102,Portación ilegal de arma
+70,2025-07-19,08:59:50,Jiménez Martínez Juan Carlos Roberto,36,Guanajuato,Irapuato,-101.3337,20.7175,Robo de hidrocarburo
+71,2025-02-01,23:20:03,Romero Ramos Miguel Ángel,50,Estado de México,Toluca,-99.6745,19.3351,Robo a negocio
+72,2025-12-12,07:25:07,Domínguez Medina Alicia,60,Yucatán,Mérida,-89.6384,20.9765,Acoso
+73,2025-04-15,21:45:20,Medina Ortiz Antonio,47,Nuevo León,Monterrey,-100.2864,25.7229,Portación ilegal de arma
+74,2025-08-23,19:36:06,Rodríguez Gutiérrez Ana María Juana,74,Estado de México,Nezahualcóyotl,-98.983,19.4679,Amenazas
+75,2025-08-13,17:45:19,Estrada Peña Martha Ana María,34,Estado de México,Ecatepec de Morelos,-99.0058,19.639,Robo a casa habitación
+76,2025-05-20,09:38:13,Vega Aguilar Valeria Paola,34,Aguascalientes,Aguascalientes,-102.3076,21.8592,Acoso
+77,2025-01-23,00:21:49,Flores Vargas Guillermo,53,Jalisco,Puerto Vallarta,-105.2711,20.6649,Robo a casa habitación
+78,2025-10-07,01:53:23,Ramos Navarro Ana María Daniela,37,San Luis Potosí,San Luis Potosí,-100.9465,22.2099,Daño a propiedad ajena
+79,2025-07-03,06:43:15,Cervantes Moreno Hugo Juan Carlos,77,Michoacán,Morelia,-101.1524,19.7292,Amenazas
+80,2025-07-31,00:11:47,Aguilar Hernández Guadalupe Martha,42,Baja California,Mexicali,-115.5055,32.6859,Narcomenudeo
+81,2025-06-29,09:52:50,Velázquez Velázquez Norma,39,Chihuahua,Chihuahua,-106.0543,28.6664,Acoso
+82,2025-06-29,20:32:25,Lara Gutiérrez Manuel,74,Chihuahua,Juárez,-106.3549,31.6679,Acoso
+83,2025-01-20,03:38:27,Soto Sánchez Héctor,75,Ciudad de México,Gustavo A. Madero,-99.1369,19.4852,Robo de vehículo
+84,2025-01-01,16:59:51,Gutiérrez Lara Diana Marisol,78,Chiapas,Tuxtla Gutiérrez,-93.0977,16.7737,Fraude
+85,2025-06-03,16:19:42,Hernández Sánchez Iván José Luis,30,Jalisco,Guadalajara,-103.3421,20.6865,Amenazas
+86,2025-11-12,18:19:25,Navarro Guzmán Eduardo Ramón,68,Yucatán,Mérida,-89.6378,20.9807,Narcomenudeo
+87,2025-08-15,21:13:32,Álvarez Ramírez Valeria Yolanda,23,Michoacán,Morelia,-101.2275,19.7138,Violencia intrafamiliar
+88,2025-03-17,00:02:15,Álvarez Estrada Alicia Regina,30,Veracruz,Xalapa,-96.9329,19.5596,Portación ilegal de arma
+89,2025-02-24,13:14:11,Maldonado Mendoza Iván,33,Estado de México,Ecatepec de Morelos,-98.9999,19.5956,Secuestro
+90,2025-10-14,19:20:48,Vázquez Estrada Alejandro Alberto,46,Chihuahua,Juárez,-106.3708,31.7252,Acoso
+91,2025-09-24,15:40:15,Cruz Vázquez Verónica Beatriz,39,Nuevo León,Monterrey,-100.3719,25.7193,Robo a casa habitación
+92,2025-04-29,12:44:09,Vega Ríos Alicia Yolanda,52,Quintana Roo,Benito Juárez,-86.8635,21.1416,Robo de vehículo
+93,2025-07-19,18:44:01,Domínguez López Raúl,37,Veracruz,Xalapa,-96.8833,19.5883,Robo de vehículo
+94,2025-10-03,23:47:34,Ibarra Velázquez Jesús,45,Guerrero,Acapulco de Juárez,-99.8664,16.8229,Robo a transeúnte
+95,2025-03-26,14:58:08,Estrada Gutiérrez Natalia Regina,60,Baja California,Tijuana,-116.9643,32.4584,Narcomenudeo
+96,2025-04-04,01:16:24,Sánchez Ríos Gabriel Héctor,35,Jalisco,Guadalajara,-103.3718,20.6452,Portación ilegal de arma
+97,2025-10-04,01:22:14,Peña Rodríguez Verónica,30,Baja California,Tijuana,-117.0023,32.5121,Toma de caseta
+98,2025-12-09,03:36:13,Jiménez Maldonado Alejandro Edgar,56,Estado de México,Ecatepec de Morelos,-99.0636,19.6278,Defraudación fiscal
+99,2025-02-25,18:01:59,Torres Domínguez Roberto Arturo,55,Tamaulipas,Reynosa,-98.2603,26.0443,Defraudación fiscal
+100,2025-12-17,19:51:07,Domínguez Reyes Gerardo Arturo,50,Tabasco,Centro,-92.895,17.9641,Toma de caseta
+101,2025-02-24,13:23:40,Jiménez Vega Rosa Mariana,59,Chihuahua,Chihuahua,-106.0604,28.6416,Toma de caseta
+102,2025-08-27,13:52:46,Ramos Cruz Enrique,35,Jalisco,Zapopan,-103.4035,20.7044,Robo a transeúnte
+103,2025-06-22,00:31:54,Sánchez García Raúl,69,Chihuahua,Juárez,-106.3656,31.684,Acoso
+104,2025-10-12,00:33:12,Méndez Medina Iván Luis,62,Quintana Roo,Solidaridad,-87.0607,20.6517,Portación ilegal de arma
+105,2025-02-17,09:14:25,Maldonado Medina Alberto Iván,51,Querétaro,Querétaro,-100.3454,20.5726,Extorsión
+106,2025-06-30,22:29:17,Torres Ortiz Adriana,38,Estado de México,Ecatepec de Morelos,-98.9849,19.6243,Amenazas
+107,2025-04-09,06:47:30,Cruz Ramos Roberto,36,Michoacán,Uruapan,-102.0558,19.4089,Robo de hidrocarburo
+108,2025-03-06,08:02:03,Navarro Martínez Martha Leticia,54,Sinaloa,Mazatlán,-106.436,23.2469,Amenazas
+109,2025-01-27,08:55:30,Salazar Rodríguez Arturo Marco Antonio,58,Oaxaca,Oaxaca de Juárez,-96.7481,17.0243,Defraudación fiscal
+110,2025-02-13,07:07:35,Hernández Ibarra Karla Karla,37,Yucatán,Mérida,-89.6395,21.019,Daño a propiedad ajena
+111,2025-11-09,23:06:48,Ríos Vargas Lilia Guadalupe,33,Guanajuato,Celaya,-100.8675,20.5442,Robo de vehículo
+112,2025-08-19,22:38:30,Martínez Reyes Alejandra Fernanda,22,Oaxaca,Oaxaca de Juárez,-96.7388,17.0387,Violencia intrafamiliar
+113,2025-08-06,03:34:14,Peña Gómez Arturo,21,Puebla,Puebla,-98.2205,19.0593,Defraudación fiscal
+114,2025-08-13,03:29:44,Torres Maldonado Adrián Julio,49,Jalisco,Zapopan,-103.446,20.688,Robo de vehículo
+115,2025-06-15,19:16:01,Méndez Velázquez Regina Daniela,66,Guanajuato,Celaya,-100.8279,20.5376,Acoso
+116,2025-04-03,18:27:40,Ruiz Méndez David Gabriel,38,Chiapas,Tuxtla Gutiérrez,-93.1439,16.7084,Robo de vehículo
+117,2025-12-22,15:18:42,Morales Navarro Lilia Margarita,34,Nuevo León,Monterrey,-100.3027,25.6416,Secuestro
+118,2025-01-01,21:55:34,Jiménez Hernández Mariana,41,Coahuila,Torreón,-103.4175,25.5605,Daño a propiedad ajena
+119,2025-04-15,08:35:08,Martínez Vázquez Carlos,58,Coahuila,Saltillo,-100.959,25.4599,Defraudación fiscal
+120,2025-10-10,00:35:26,Méndez Velázquez María Carmen Sofía,49,Sinaloa,Mazatlán,-106.4527,23.2509,Toma de caseta
+121,2025-08-30,07:29:35,Gómez López Marisol,35,Jalisco,Guadalajara,-103.3012,20.654,Acoso
+122,2025-01-02,09:46:19,Ramos Ramos Guillermo,52,Quintana Roo,Solidaridad,-87.0558,20.6276,Robo de hidrocarburo
+123,2025-07-13,14:59:20,Díaz Maldonado Gabriela Alicia,20,Nuevo León,Monterrey,-100.3095,25.7045,Robo a transeúnte
+124,2025-07-17,21:50:52,Peña Gómez José Luis,50,Yucatán,Mérida,-89.66,20.9532,Narcomenudeo
+125,2025-02-21,16:58:29,Guzmán Gómez Arturo,48,Chihuahua,Juárez,-106.3899,31.6839,Robo a negocio
+126,2025-06-18,21:54:34,López Sánchez Hugo,22,Michoacán,Morelia,-101.1579,19.7105,Homicidio
+127,2025-02-16,13:06:48,Vargas Vega Guadalupe Silvia,75,Baja California,Tijuana,-116.8908,32.4546,Defraudación fiscal
+128,2025-07-03,11:27:09,Medina Mendoza Alejandro,29,Estado de México,Toluca,-99.6494,19.3109,Homicidio
+129,2025-09-12,18:09:14,Jiménez Vargas Pedro Francisco,75,Quintana Roo,Benito Juárez,-86.8258,21.1901,Amenazas
+130,2025-02-07,14:22:37,Torres Vargas Salvador Antonio,30,Veracruz,Xalapa,-96.9425,19.5883,Robo a transeúnte
+131,2025-10-20,11:36:18,Maldonado Martínez Beatriz Leticia,54,Oaxaca,Oaxaca de Juárez,-96.6821,17.0823,Toma de caseta
+132,2025-05-27,07:38:51,Soto Velázquez Ana María Martha,75,Tamaulipas,Reynosa,-98.2991,26.0846,Narcomenudeo
+133,2025-01-18,18:23:46,Flores Méndez David Fernando,30,Campeche,Carmen,-91.7924,18.6587,Desaparición forzada
+134,2025-09-29,16:58:17,Ramírez Ortiz Gabriel Manuel,47,Estado de México,Nezahualcóyotl,-98.9233,19.3941,Robo a transeúnte
+135,2025-10-13,11:05:50,Morales Guzmán Salvador,41,Oaxaca,Oaxaca de Juárez,-96.739,17.0799,Robo a transeúnte
+136,2025-11-23,11:06:43,Velázquez Álvarez Gabriela Marisol,58,Quintana Roo,Benito Juárez,-86.8558,21.1909,Robo de vehículo
+137,2025-03-01,04:02:02,Torres Ruiz Verónica,74,Ciudad de México,Cuauhtémoc,-99.1473,19.4081,Robo de hidrocarburo
+138,2025-08-03,18:47:46,Gómez Hernández Alicia Beatriz,20,San Luis Potosí,San Luis Potosí,-100.9922,22.1417,Homicidio
+139,2025-07-05,03:43:23,Gutiérrez Peña Óscar,35,Guanajuato,León,-101.6251,21.1768,Narcomenudeo
+140,2025-02-16,21:13:41,Vargas Ibarra Yolanda,33,Campeche,Carmen,-91.8595,18.6587,Robo de hidrocarburo
+141,2025-04-17,18:13:52,Velázquez Aguilar Beatriz,72,Campeche,Campeche,-90.526,19.879,Amenazas
+142,2025-02-26,21:55:01,Flores Guzmán César,38,Baja California,Tijuana,-117.0395,32.4674,Robo de vehículo
+143,2025-09-27,03:47:04,Álvarez Vázquez Guillermo,50,Michoacán,Uruapan,-102.0765,19.4556,Secuestro
+144,2025-06-04,14:41:01,Romero Álvarez Jorge Daniel,63,Jalisco,Zapopan,-103.4419,20.6873,Robo a casa habitación
+145,2025-02-03,04:17:39,Vargas Ramos Edgar Gonzalo,36,Quintana Roo,Benito Juárez,-86.8456,21.1506,Fraude
+146,2025-12-02,20:56:49,Navarro Ríos Javier David,39,Quintana Roo,Benito Juárez,-86.8216,21.1399,Extorsión
+147,2025-08-07,10:42:16,Guerrero Gómez Enrique,71,Estado de México,Toluca,-99.6723,19.2593,Desaparición forzada
+148,2025-03-08,17:03:37,Navarro Navarro David,40,Chiapas,Tuxtla Gutiérrez,-93.1177,16.7753,Daño a propiedad ajena
+149,2025-05-28,19:19:22,Moreno Domínguez Andrea,32,Estado de México,Naucalpan de Juárez,-99.2355,19.461,Fraude
+150,2025-05-23,18:14:51,González Navarro Victoria Rosa,35,Sinaloa,Culiacán,-107.4149,24.8422,Amenazas
+151,2025-03-15,18:42:25,Rodríguez Gómez Mariana,31,Veracruz,Xalapa,-96.9261,19.5536,Desaparición forzada
+152,2025-06-09,23:20:49,Domínguez Ibarra Sofía,28,Coahuila,Torreón,-103.4718,25.504,Narcomenudeo
+153,2025-12-05,13:31:38,Vázquez Hernández Adrián,25,Querétaro,Querétaro,-100.3917,20.573,Toma de caseta
+154,2025-09-27,21:19:02,Velázquez Morales Patricia,37,Guanajuato,Irapuato,-101.3189,20.7014,Defraudación fiscal
+155,2025-06-17,03:00:31,González García Ximena Gabriela,50,Ciudad de México,Iztapalapa,-99.0355,19.395,Robo a negocio
+156,2025-07-23,23:02:27,Pérez Jiménez Regina Diana,54,Veracruz,Veracruz,-96.1466,19.1909,Fraude
+157,2025-07-27,00:20:10,Estrada Jiménez Ramón,72,Estado de México,Naucalpan de Juárez,-99.2329,19.4546,Secuestro
+158,2025-02-10,12:55:19,Aguilar Velázquez Arturo,50,Tamaulipas,Reynosa,-98.279,26.0314,Desaparición forzada
+159,2025-06-29,23:52:41,Gómez Medina Elizabeth,30,Guanajuato,Celaya,-100.8192,20.5482,Robo a negocio
+160,2025-04-01,20:31:29,Domínguez Ramos Armando Juan Carlos,46,Estado de México,Nezahualcóyotl,-98.9569,19.4269,Acoso
+161,2025-10-30,01:22:32,Rodríguez Torres Ricardo Miguel Ángel,41,Sinaloa,Mazatlán,-106.3936,23.2077,Robo a negocio
+162,2025-11-11,19:32:24,Jiménez Ramos Regina Adriana,38,Coahuila,Saltillo,-101.0149,25.4276,Daño a propiedad ajena
+163,2025-08-19,03:51:57,Aguilar Vega Daniela,33,Jalisco,Zapopan,-103.3976,20.7791,Amenazas
+164,2025-07-06,11:58:18,López Hernández Gabriel,22,Nuevo León,Guadalupe,-100.2025,25.6566,Defraudación fiscal
+165,2025-05-10,23:54:42,Ibarra Gómez César,60,Campeche,Campeche,-90.549,19.8733,Robo a transeúnte
+166,2025-03-08,19:45:05,Torres Navarro José Luis Gonzalo,23,Tabasco,Centro,-92.9292,17.997,Portación ilegal de arma
+167,2025-07-05,09:11:13,Aguilar Ruiz Ana María,27,Estado de México,Nezahualcóyotl,-98.9412,19.4096,Secuestro
+168,2025-10-04,23:56:33,Reyes Cervantes Edgar,42,Campeche,Campeche,-90.4969,19.813,Amenazas
+169,2025-08-13,01:26:23,Lara Medina Guillermo Javier,52,Michoacán,Morelia,-101.1691,19.6848,Toma de caseta
+170,2025-04-10,11:43:36,Vázquez Jiménez Adrián Gonzalo,44,Puebla,Puebla,-98.1999,19.0617,Robo a casa habitación
+171,2025-05-09,01:41:30,Guerrero Navarro Alejandra,23,Puebla,Puebla,-98.1895,19.0073,Robo a casa habitación
+172,2025-08-12,02:58:14,Vázquez Soto Claudia Norma,50,San Luis Potosí,San Luis Potosí,-100.9207,22.1436,Desaparición forzada
+173,2025-04-25,00:20:59,Moreno Vega José Luis,20,Sinaloa,Mazatlán,-106.4328,23.2917,Robo a casa habitación
+174,2025-12-28,15:28:39,Guzmán Méndez Patricia Sofía,53,Coahuila,Saltillo,-101.0189,25.4328,Defraudación fiscal
+175,2025-05-02,09:07:03,Medina Hernández Manuel,71,Guerrero,Acapulco de Juárez,-99.8984,16.8797,Secuestro
+176,2025-10-22,07:45:09,Martínez González Verónica Regina,44,Guanajuato,Celaya,-100.8732,20.5531,Desaparición forzada
+177,2025-02-04,16:34:32,Castillo Navarro Andrea Daniela,58,Veracruz,Xalapa,-96.9322,19.5985,Portación ilegal de arma
+178,2025-07-02,02:22:15,Cervantes Vargas Ana María Daniela,40,Ciudad de México,Cuauhtémoc,-99.1379,19.4203,Narcomenudeo
+179,2025-12-23,15:40:11,Flores Rodríguez Mario,30,Baja California,Mexicali,-115.3728,32.6791,Extorsión
+180,2025-06-08,16:25:52,Gutiérrez Álvarez Roberto,36,Querétaro,Querétaro,-100.4152,20.6162,Extorsión
+181,2025-05-20,03:51:23,González Morales Gabriel Fernando,49,Guerrero,Acapulco de Juárez,-99.8203,16.8567,Acoso
+182,2025-02-12,23:27:05,González Ibarra Margarita Martha,23,Nuevo León,Monterrey,-100.3494,25.6961,Robo de vehículo
+183,2025-03-27,22:28:22,Vázquez Reyes Jesús Miguel Ángel,22,Chiapas,Tuxtla Gutiérrez,-93.1237,16.751,Amenazas
+184,2025-01-16,04:54:38,Lara Vázquez Marisol,33,Tabasco,Centro,-92.9417,17.9666,Daño a propiedad ajena
+185,2025-11-06,04:43:28,Guerrero Guerrero Marco Antonio,26,Sonora,Cajeme,-109.9348,27.4667,Acoso
+186,2025-05-08,03:01:47,García Ruiz Pedro,67,Chihuahua,Juárez,-106.4521,31.7204,Defraudación fiscal
+187,2025-12-22,15:12:07,Flores Rodríguez Guillermo,23,Oaxaca,Oaxaca de Juárez,-96.6811,17.0974,Desaparición forzada
+188,2025-12-30,02:35:34,Martínez Torres Teresa,50,Michoacán,Uruapan,-102.0639,19.3897,Robo a casa habitación
+189,2025-05-02,15:01:23,Navarro Domínguez Iván José Luis,57,Estado de México,Toluca,-99.6481,19.2566,Toma de caseta
+190,2025-09-27,13:49:26,Domínguez Rodríguez Marisol Karla,47,Oaxaca,Oaxaca de Juárez,-96.7497,17.0614,Robo de hidrocarburo
+191,2025-11-24,18:11:49,Flores González Mariana,27,Sinaloa,Culiacán,-107.4177,24.7665,Homicidio
+192,2025-06-27,16:57:18,Méndez Ortiz Ana María Silvia,57,Ciudad de México,Cuauhtémoc,-99.138,19.4056,Robo a casa habitación
+193,2025-03-29,21:39:46,Ibarra Aguilar Lilia,20,Tabasco,Centro,-92.9535,18.0071,Violencia intrafamiliar
+194,2025-10-20,13:39:40,Pérez Ruiz Alberto Luis,69,Oaxaca,Oaxaca de Juárez,-96.7237,17.0525,Daño a propiedad ajena
+195,2025-03-22,14:26:30,Jiménez Ríos Armando,73,Nuevo León,Monterrey,-100.2939,25.7034,Robo a transeúnte
+196,2025-03-08,11:32:35,Moreno Sánchez María Carmen Beatriz,46,Michoacán,Morelia,-101.2449,19.6713,Robo a transeúnte
+197,2025-11-12,13:15:55,Ramírez Sánchez Alejandro,49,Sonora,Hermosillo,-110.9121,29.0667,Toma de caseta
+198,2025-01-12,02:25:32,Jiménez Medina Claudia Claudia,36,Guerrero,Acapulco de Juárez,-99.8157,16.8798,Toma de caseta
+199,2025-05-27,17:00:54,Moreno González Teresa Norma,41,Baja California,Mexicali,-115.4359,32.6401,Violencia intrafamiliar
+200,2025-07-05,17:18:04,López Castillo Hugo Hugo,25,Campeche,Carmen,-91.8406,18.6775,Extorsión
+201,2025-01-27,08:05:49,Hernández Cruz Francisca,52,Ciudad de México,Iztapalapa,-99.0318,19.3499,Amenazas
+202,2025-03-11,10:35:21,Maldonado Medina Diana,67,Estado de México,Toluca,-99.6498,19.3379,Portación ilegal de arma
+203,2025-06-11,23:28:06,Reyes Méndez Victoria,36,Jalisco,Puerto Vallarta,-105.2588,20.6659,Daño a propiedad ajena
+204,2025-06-06,10:33:51,Álvarez Ríos Óscar,75,Tabasco,Centro,-92.9115,17.9813,Toma de caseta
+205,2025-09-24,21:26:23,Castillo Reyes Paola,60,Chihuahua,Juárez,-106.4362,31.667,Robo a transeúnte
+206,2025-02-07,23:29:24,Domínguez Luna Roberto,55,Estado de México,Toluca,-99.6509,19.3332,Desaparición forzada
+207,2025-04-28,12:34:32,Cárdenas Carrillo Paola Erika,58,Michoacán,Uruapan,-102.0015,19.4235,Robo a casa habitación
+208,2025-10-02,14:24:48,Jiménez Reyes Fernanda,30,Baja California,Tijuana,-116.9796,32.4756,Acoso
+209,2025-08-11,20:26:00,Moreno Estrada Lorena Lilia,23,Jalisco,Puerto Vallarta,-105.2163,20.6918,Robo a transeúnte
+210,2025-02-07,17:44:40,Morales Pérez Alberto Ricardo,66,Ciudad de México,Iztapalapa,-99.0721,19.3501,Amenazas
+211,2025-08-03,02:45:55,Lara Gómez Alfonso,23,Tamaulipas,Reynosa,-98.2781,26.0257,Robo de hidrocarburo
+212,2025-06-06,04:58:41,Luna Martínez José Luis Julio,80,Nuevo León,Guadalupe,-100.2059,25.6862,Robo a transeúnte
+213,2025-08-10,01:47:08,Jiménez Cervantes Karla Yadira,65,Chiapas,Tuxtla Gutiérrez,-93.1171,16.7361,Portación ilegal de arma
+214,2025-03-23,16:20:55,Mendoza Castillo Valeria Martha,52,San Luis Potosí,San Luis Potosí,-100.9759,22.1425,Robo a negocio
+215,2025-05-20,16:15:13,Sánchez Ortiz Adrián,23,Guanajuato,León,-101.6442,21.1305,Portación ilegal de arma
+216,2025-04-10,08:36:14,Méndez Ibarra Gabriel,53,Ciudad de México,Cuauhtémoc,-99.1255,19.408,Robo de hidrocarburo
+217,2025-03-11,15:31:46,Morales Luna Lorena Regina,73,Guerrero,Acapulco de Juárez,-99.8086,16.8541,Secuestro
+218,2025-03-06,19:40:00,Montes Montes Santiago César,25,Aguascalientes,Aguascalientes,-102.3039,21.8861,Robo de vehículo
+219,2025-06-11,11:13:49,Vázquez Aguilar Francisca,80,Aguascalientes,Aguascalientes,-102.3125,21.9342,Acoso
+220,2025-03-31,17:24:23,Rodríguez Martínez Valeria Rocío,38,Aguascalientes,Aguascalientes,-102.3448,21.9444,Robo a transeúnte
+221,2025-06-02,03:29:36,Espinosa Vega Rafael,46,Chihuahua,Chihuahua,-106.1068,28.6641,Desaparición forzada
+222,2025-05-08,22:29:32,Domínguez Cruz Fernando,25,Baja California,Tijuana,-116.9507,32.4928,Robo a casa habitación
+223,2025-09-02,17:02:30,Gutiérrez Gómez Javier Edgar,73,Baja California,Mexicali,-115.3701,32.6463,Defraudación fiscal
+224,2025-12-28,18:57:00,Sánchez Cárdenas Santiago,74,Estado de México,Nezahualcóyotl,-98.9915,19.4672,Robo de vehículo
+225,2025-07-03,13:02:38,Guzmán Ruiz Daniela,35,Sonora,Cajeme,-109.9011,27.4466,Secuestro
+226,2025-04-10,09:31:55,Jiménez Velázquez Jorge,46,Coahuila,Torreón,-103.4521,25.5436,Violencia intrafamiliar
+227,2025-09-24,02:40:25,Hernández Ríos Miguel Ángel,54,Jalisco,Puerto Vallarta,-105.2451,20.6809,Desaparición forzada
+228,2025-03-20,15:08:12,Ríos Medina Patricia,22,Veracruz,Veracruz,-96.1791,19.2127,Extorsión
+229,2025-10-08,00:02:59,Medina Cárdenas Fernando Antonio,25,Sinaloa,Mazatlán,-106.3978,23.2671,Violencia intrafamiliar
+230,2025-09-21,00:47:23,Montes Gómez David,32,Sonora,Hermosillo,-110.9565,29.0862,Robo de hidrocarburo
+231,2025-04-07,12:04:57,Ruiz Reyes Alberto,64,Estado de México,Naucalpan de Juárez,-99.2432,19.4476,Desaparición forzada
+232,2025-10-10,19:01:28,Mendoza Soto Eduardo Héctor,77,Aguascalientes,Aguascalientes,-102.267,21.8606,Fraude
+233,2025-10-31,21:20:47,Méndez Luna Rosa Alicia,26,Quintana Roo,Solidaridad,-87.031,20.6112,Amenazas
+234,2025-02-14,10:02:06,Gómez Velázquez Roberto Gustavo,43,Aguascalientes,Aguascalientes,-102.3386,21.8556,Robo a negocio
+235,2025-03-10,21:02:22,Vázquez Ríos Verónica,68,Jalisco,Puerto Vallarta,-105.2686,20.6473,Portación ilegal de arma
+236,2025-05-30,10:42:25,Soto Montes Claudia,53,Estado de México,Nezahualcóyotl,-98.995,19.391,Homicidio
+237,2025-03-06,17:50:00,Montes Ibarra Iván Gerardo,41,Tamaulipas,Reynosa,-98.2883,26.033,Daño a propiedad ajena
+238,2025-11-05,09:22:20,Maldonado Orozco Valeria Erika,18,Tabasco,Centro,-92.9421,17.9594,Amenazas
+239,2025-11-09,10:28:55,Moreno Cárdenas Gloria Irma,22,Guanajuato,León,-101.6842,21.1005,Toma de caseta
+240,2025-05-26,20:56:35,Gutiérrez Ramírez Pedro,64,Baja California,Tijuana,-116.8698,32.5264,Amenazas
+241,2025-04-09,11:11:06,Flores Vega María Carmen Marisol,41,Aguascalientes,Aguascalientes,-102.3139,21.9415,Acoso
+242,2025-07-30,02:39:16,Mendoza Montes Yolanda,36,Tamaulipas,Reynosa,-98.2317,26.1066,Defraudación fiscal
+243,2025-08-14,07:00:05,Orozco Salazar Francisca Juana,78,Oaxaca,Oaxaca de Juárez,-96.6876,17.0344,Robo a transeúnte
+244,2025-01-01,13:13:15,Guzmán Ríos Enrique,29,Ciudad de México,Cuauhtémoc,-99.1616,19.416,Robo a transeúnte
+245,2025-06-06,02:55:01,Salazar Montes Marco Antonio Miguel Ángel,58,Oaxaca,Oaxaca de Juárez,-96.745,17.0635,Defraudación fiscal
+246,2025-06-09,19:35:50,Cervantes Aguilar Silvia,36,Guanajuato,León,-101.6703,21.1227,Robo de vehículo
+247,2025-02-03,04:10:42,Romero Navarro Karla,55,Guanajuato,León,-101.6482,21.1201,Robo de vehículo
+248,2025-12-31,17:23:04,Orozco Ríos Daniela Ximena,77,Sinaloa,Culiacán,-107.4292,24.8201,Daño a propiedad ajena
+249,2025-03-21,20:33:06,Vega Romero Hugo Héctor,39,Chiapas,Tuxtla Gutiérrez,-93.0942,16.7146,Robo de vehículo
+250,2025-12-03,21:06:05,Reyes Ríos Lorena,60,Yucatán,Mérida,-89.619,20.9502,Acoso
+251,2025-05-26,13:54:11,Gutiérrez Mendoza Natalia,56,Campeche,Campeche,-90.5203,19.8416,Fraude
+252,2025-08-21,20:15:40,Ríos Carrillo Gerardo,36,Quintana Roo,Benito Juárez,-86.8208,21.1373,Robo de hidrocarburo
+253,2025-10-16,18:41:50,Aguilar Díaz Teresa,21,Yucatán,Mérida,-89.5898,20.9297,Robo de vehículo
+254,2025-12-06,05:57:06,Cervantes Estrada Regina,42,Campeche,Carmen,-91.8087,18.6306,Toma de caseta
+255,2025-09-27,07:56:40,Montes Mendoza Armando Edgar,58,Jalisco,Guadalajara,-103.2902,20.6985,Acoso
+256,2025-06-22,21:30:11,Medina Moreno Teresa,77,Baja California,Mexicali,-115.3886,32.614,Amenazas
+257,2025-12-17,21:25:47,Ríos García Vanessa,80,Guerrero,Acapulco de Juárez,-99.8995,16.87,Robo a casa habitación
+258,2025-05-22,11:43:32,Vargas Vázquez Diana,65,Quintana Roo,Solidaridad,-87.0962,20.6317,Robo de vehículo
+259,2025-08-02,22:05:20,Vázquez Jiménez Daniela,63,Querétaro,Querétaro,-100.3422,20.5665,Robo de hidrocarburo
+260,2025-12-22,21:58:35,Álvarez Cárdenas Ricardo,29,Campeche,Carmen,-91.8598,18.6453,Toma de caseta
+261,2025-08-08,20:53:00,Soto Peña Juana Ximena,37,Oaxaca,Oaxaca de Juárez,-96.7435,17.0257,Daño a propiedad ajena
+262,2025-03-02,17:08:33,Guzmán Ibarra Óscar Rodrigo,49,Estado de México,Nezahualcóyotl,-99.0017,19.4599,Homicidio
+263,2025-06-18,22:26:47,Ruiz Salazar Raúl,50,Veracruz,Xalapa,-96.932,19.5282,Fraude
+264,2025-07-08,05:12:05,Rodríguez González Guillermo Rodrigo,20,Jalisco,Guadalajara,-103.2864,20.6252,Secuestro
+265,2025-07-21,12:53:54,Cárdenas Aguilar Arturo Gabriel,56,Guanajuato,Celaya,-100.8444,20.5097,Secuestro
+266,2025-06-14,01:52:13,Ríos Martínez Juan Carlos Armando,56,Quintana Roo,Solidaridad,-87.0572,20.6289,Daño a propiedad ajena
+267,2025-11-12,15:53:09,Ríos Aguilar Camila Gabriela,72,Sinaloa,Culiacán,-107.4337,24.8411,Narcomenudeo
+268,2025-09-04,10:30:40,Vázquez Jiménez Esteban Mario,23,Tabasco,Centro,-92.9334,17.9694,Fraude
+269,2025-11-09,10:24:36,Domínguez Estrada Vanessa,21,Puebla,Puebla,-98.201,19.0496,Narcomenudeo
+270,2025-12-13,19:17:38,Medina Luna Gonzalo,33,Jalisco,Guadalajara,-103.2822,20.7008,Robo a transeúnte
+271,2025-10-08,02:23:29,Maldonado Vargas Juana,62,Yucatán,Mérida,-89.5735,20.9328,Defraudación fiscal
+272,2025-08-01,04:10:29,Cruz Estrada Alejandra,30,Yucatán,Mérida,-89.595,20.9794,Defraudación fiscal
+273,2025-04-09,19:28:01,García Ramírez Armando,20,Estado de México,Naucalpan de Juárez,-99.2522,19.4546,Robo a negocio
+274,2025-03-31,14:27:11,Moreno Navarro Josefina,24,Jalisco,Guadalajara,-103.3562,20.7091,Defraudación fiscal
+275,2025-03-29,14:48:08,Ramos Guerrero Hugo,49,Sinaloa,Culiacán,-107.3774,24.7933,Amenazas
+276,2025-10-19,04:12:14,Torres Valdez Felipe,55,Guanajuato,León,-101.7031,21.0959,Toma de caseta
+277,2025-03-02,03:19:40,García Maldonado Carmen Vanessa,58,Chiapas,Tuxtla Gutiérrez,-93.1047,16.7324,Homicidio
+278,2025-11-14,13:58:45,Rodríguez Montes Iván Antonio,35,Michoacán,Morelia,-101.1883,19.7372,Violencia intrafamiliar
+279,2025-01-05,21:45:57,Méndez Hernández Arturo Fernando,47,Nuevo León,Monterrey,-100.3364,25.6805,Defraudación fiscal
+280,2025-02-19,14:40:01,Gómez Ortiz Guillermo,69,Quintana Roo,Benito Juárez,-86.8707,21.1851,Toma de caseta
+281,2025-09-03,11:23:54,Salazar Velázquez Jesús Marco Antonio,51,Estado de México,Toluca,-99.6285,19.2603,Desaparición forzada
+282,2025-07-11,14:28:24,Gómez García Josefina,61,Nuevo León,Guadalupe,-100.2183,25.6645,Robo a casa habitación
+283,2025-12-12,17:15:47,Ríos González Alejandro Pedro,54,San Luis Potosí,San Luis Potosí,-100.9236,22.2036,Robo a transeúnte
+284,2025-10-01,22:27:43,Peña Guzmán Gabriela Irma,56,Michoacán,Uruapan,-102.0321,19.3924,Narcomenudeo
+285,2025-11-10,10:45:00,Peña Jiménez Gustavo Miguel Ángel,33,Baja California,Tijuana,-116.8893,32.476,Amenazas
+286,2025-09-09,05:42:49,Peña Ramírez Rosa,59,Chihuahua,Chihuahua,-106.1089,28.6583,Daño a propiedad ajena
+287,2025-07-15,18:26:16,Montes Maldonado Arturo,32,Jalisco,Zapopan,-103.4198,20.78,Robo a negocio
+288,2025-07-07,05:26:17,Luna Jiménez Miguel Ángel,33,Campeche,Campeche,-90.5372,19.8371,Fraude
+289,2025-09-23,15:02:58,Estrada Orozco Roberto,32,Baja California,Tijuana,-117.0368,32.5189,Secuestro
+290,2025-10-03,16:30:34,Vargas Ruiz Armando,69,Veracruz,Veracruz,-96.1281,19.2006,Secuestro
+291,2025-11-15,06:52:12,Reyes Cervantes Beatriz Andrea,36,Campeche,Carmen,-91.8409,18.6339,Robo a casa habitación
+292,2025-05-07,04:04:23,Vargas Velázquez Hugo,46,Aguascalientes,Aguascalientes,-102.3479,21.9212,Daño a propiedad ajena
+293,2025-11-28,19:25:46,Luna Valdez Alejandro,58,Guanajuato,León,-101.6233,21.1624,Defraudación fiscal
+294,2025-11-25,13:15:28,Ramos Vargas César,39,Sinaloa,Mazatlán,-106.4216,23.2923,Acoso
+295,2025-11-17,15:23:32,Ramos Guerrero Paola Mariana,22,Tabasco,Centro,-92.916,17.9433,Daño a propiedad ajena
+296,2025-12-08,11:25:43,Ruiz Peña Yolanda,19,Guanajuato,Irapuato,-101.3663,20.692,Robo a casa habitación
+297,2025-05-15,07:27:08,Ramos Castillo Alfonso Roberto,76,Baja California,Ensenada,-116.5544,31.7596,Homicidio
+298,2025-12-09,05:15:03,Ruiz Aguilar Felipe,43,Veracruz,Veracruz,-96.1073,19.1762,Robo de hidrocarburo
+299,2025-06-09,20:49:24,Maldonado García Armando,32,Querétaro,Querétaro,-100.3616,20.5835,Daño a propiedad ajena
+300,2025-04-05,13:40:21,Luna Jiménez Paola,19,Coahuila,Torreón,-103.4743,25.5747,Robo a negocio
+301,2025-03-25,22:06:08,Aguilar Peña Verónica Adriana,66,Michoacán,Morelia,-101.2464,19.6954,Secuestro
+302,2025-04-22,15:21:35,Flores Maldonado Yadira Andrea,55,Chiapas,Tuxtla Gutiérrez,-93.1485,16.7498,Fraude
+303,2025-08-25,02:42:47,Soto Cervantes Karla,55,Ciudad de México,Cuauhtémoc,-99.1422,19.4139,Homicidio
+304,2025-04-25,07:10:05,Cruz Luna Luis,33,Baja California,Ensenada,-116.6441,31.8522,Desaparición forzada
+305,2025-03-01,07:32:58,Torres Guzmán Lilia Vanessa,60,Sonora,Cajeme,-109.9187,27.4952,Homicidio
+306,2025-07-08,10:58:29,Estrada Ríos Ricardo Arturo,68,Aguascalientes,Aguascalientes,-102.3399,21.9336,Toma de caseta
+307,2025-07-20,06:33:53,Maldonado Mendoza Juana,64,Campeche,Campeche,-90.5101,19.8103,Amenazas
+308,2025-11-15,18:41:44,Torres Ortiz Victoria Lilia,35,Sonora,Hermosillo,-110.9589,29.0277,Narcomenudeo
+309,2025-06-23,03:08:29,Cervantes Flores Daniel Sergio,59,Ciudad de México,Gustavo A. Madero,-99.1282,19.5453,Homicidio
+310,2025-11-28,14:20:04,Méndez Álvarez Norma Verónica,62,Veracruz,Xalapa,-96.9125,19.5448,Robo de hidrocarburo
+311,2025-12-27,08:42:56,Navarro Ramos Karla,61,Campeche,Carmen,-91.7914,18.5939,Robo a casa habitación
+312,2025-12-10,14:46:07,Cruz Flores Martha,57,Yucatán,Mérida,-89.6362,21.0133,Extorsión
+313,2025-12-18,13:18:05,Medina Domínguez Teresa Diana,67,Tamaulipas,Reynosa,-98.2437,26.0235,Homicidio
+314,2025-05-31,14:42:34,Ríos Jiménez Patricia,73,Oaxaca,Oaxaca de Juárez,-96.6908,17.0335,Defraudación fiscal
+315,2025-03-09,10:11:18,Méndez Morales David,78,Jalisco,Zapopan,-103.4492,20.7552,Secuestro
+316,2025-11-13,00:54:45,Velázquez Vázquez Mario,37,Sinaloa,Culiacán,-107.3719,24.827,Homicidio
+317,2025-08-15,07:00:54,Reyes Guerrero Ramón,75,Chiapas,Tuxtla Gutiérrez,-93.1026,16.7664,Violencia intrafamiliar
+318,2025-08-24,05:01:52,Navarro Gómez Rosa,79,Ciudad de México,Iztapalapa,-99.0266,19.3969,Secuestro
+319,2025-01-04,01:56:05,Medina Jiménez Fernando Santiago,44,Guerrero,Acapulco de Juárez,-99.8155,16.8294,Acoso
+320,2025-04-19,20:24:38,Vargas Aguilar Rosa,30,Sinaloa,Mazatlán,-106.43,23.2786,Robo a transeúnte
+321,2025-03-13,10:39:31,Montes Gutiérrez Juan Carlos Manuel,67,Michoacán,Uruapan,-102.0423,19.4442,Extorsión
+322,2025-02-08,06:23:42,Cárdenas Pérez Paola Esperanza,44,Baja California,Mexicali,-115.3989,32.6765,Toma de caseta
+323,2025-08-21,07:13:54,López Salazar Jorge Rafael,30,Guanajuato,León,-101.6675,21.0844,Secuestro
+324,2025-04-14,05:16:26,Martínez Espinosa Leticia,37,Ciudad de México,Iztapalapa,-99.0467,19.3435,Portación ilegal de arma
+325,2025-06-17,21:25:26,Carrillo Peña Salvador Daniel,42,Campeche,Campeche,-90.5024,19.8772,Robo a negocio
+326,2025-08-10,21:05:23,Ríos Cárdenas Alicia,29,Coahuila,Saltillo,-100.9367,25.4452,Homicidio
+327,2025-06-08,21:23:37,Espinosa Cruz Ximena Guadalupe,51,Quintana Roo,Solidaridad,-87.0561,20.6798,Defraudación fiscal
+328,2025-05-28,09:24:01,Peña Rodríguez Carmen Lilia,78,Chihuahua,Juárez,-106.4097,31.7407,Daño a propiedad ajena
+329,2025-09-30,16:44:39,Jiménez Mendoza Alejandra,34,Nuevo León,Guadalupe,-100.2309,25.6883,Amenazas
+330,2025-10-13,06:57:50,Ríos Domínguez Luis Carlos,28,Chihuahua,Chihuahua,-106.1151,28.6215,Extorsión
+331,2025-05-26,16:45:02,Díaz Álvarez Lucía Juana,41,Nuevo León,Monterrey,-100.2816,25.7165,Daño a propiedad ajena
+332,2025-03-01,20:43:40,Ramos García Roberto Adrián,62,Nuevo León,Guadalupe,-100.1986,25.7139,Homicidio
+333,2025-08-30,09:45:34,Espinosa Navarro Irma Paola,66,Coahuila,Torreón,-103.4065,25.5278,Desaparición forzada
+334,2025-09-10,15:54:03,Ramos Estrada Camila Ana María,52,Sinaloa,Mazatlán,-106.3886,23.2957,Robo a negocio
+335,2025-05-21,09:07:07,García Ruiz Felipe,58,San Luis Potosí,San Luis Potosí,-100.968,22.1904,Violencia intrafamiliar
+336,2025-07-02,02:27:07,Cervantes Peña Rodrigo,46,Guanajuato,Celaya,-100.8084,20.5412,Daño a propiedad ajena
+337,2025-04-20,16:10:11,Reyes Peña Vanessa,25,Michoacán,Morelia,-101.1963,19.6871,Homicidio
+338,2025-09-02,12:22:11,Sánchez Romero Verónica Mariana,25,Chihuahua,Chihuahua,-106.1716,28.6411,Robo de hidrocarburo
+339,2025-02-04,00:35:46,Estrada Méndez Felipe,74,Jalisco,Zapopan,-103.409,20.762,Daño a propiedad ajena
+340,2025-01-27,07:04:40,Ramírez Pérez Eduardo,51,Estado de México,Toluca,-99.6319,19.3383,Robo a transeúnte
+341,2025-08-28,17:57:29,Álvarez Torres Alicia,49,Michoacán,Morelia,-101.1582,19.6689,Desaparición forzada
+342,2025-09-14,06:24:20,Soto Flores Sergio,21,Veracruz,Xalapa,-96.9174,19.5795,Acoso
+343,2025-10-03,11:20:46,Ruiz Carrillo Victoria Rosa,44,Jalisco,Guadalajara,-103.3424,20.6938,Narcomenudeo
+344,2025-09-25,09:19:48,Luna Guerrero Marco Antonio,48,Nuevo León,Guadalupe,-100.2444,25.6962,Extorsión
+345,2025-05-02,06:49:04,Ríos Vega Esteban Ricardo,48,Guanajuato,Celaya,-100.8534,20.5359,Portación ilegal de arma
+346,2025-08-20,01:19:05,Morales Mendoza Rosa Beatriz,58,Campeche,Carmen,-91.8696,18.6459,Robo a casa habitación
+347,2025-10-18,02:23:56,Aguilar Mendoza Paola Silvia,76,Guanajuato,Irapuato,-101.3566,20.6829,Acoso
+348,2025-03-13,12:17:37,Carrillo Lara María Carmen,32,Coahuila,Torreón,-103.4002,25.5371,Homicidio
+349,2025-03-07,12:41:59,Peña Estrada Diana María Carmen,36,Aguascalientes,Aguascalientes,-102.2816,21.8512,Violencia intrafamiliar
+350,2025-03-30,10:42:58,Navarro Cruz César Gabriel,44,Coahuila,Torreón,-103.4282,25.5373,Portación ilegal de arma
+351,2025-08-05,09:03:12,Cervantes Ríos Alejandro Gabriel,39,Veracruz,Xalapa,-96.9402,19.5306,Extorsión
+352,2025-06-08,06:53:26,Vázquez Mendoza Pedro Gerardo,66,Sonora,Cajeme,-109.9007,27.4542,Desaparición forzada
+353,2025-12-13,00:11:51,Ríos Jiménez Josefina,19,Estado de México,Nezahualcóyotl,-98.9994,19.4626,Narcomenudeo
+354,2025-03-24,03:51:58,Valdez Velázquez Rocío,78,Sonora,Cajeme,-109.9463,27.5104,Fraude
+355,2025-07-21,21:37:14,Estrada Díaz Ricardo,75,Estado de México,Nezahualcóyotl,-98.983,19.4275,Homicidio
+356,2025-12-27,22:05:42,Domínguez Espinosa Gerardo Gabriel,57,Baja California,Mexicali,-115.5465,32.6059,Secuestro
+357,2025-05-23,18:34:58,Cervantes Álvarez Alberto,62,Coahuila,Saltillo,-100.9972,25.4595,Robo a transeúnte
+358,2025-01-10,10:23:15,Vázquez Ortiz Carlos,44,Baja California,Tijuana,-116.8559,32.5479,Narcomenudeo
+359,2025-01-05,15:47:41,Jiménez Vargas Gloria Erika,43,Yucatán,Mérida,-89.6334,21.0085,Toma de caseta
+360,2025-10-01,11:50:21,Guerrero Vega Julio Armando,51,Chihuahua,Chihuahua,-106.0944,28.6668,Violencia intrafamiliar
+361,2025-10-16,05:38:39,Pérez Valdez Martha Vanessa,57,Quintana Roo,Solidaridad,-87.0202,20.6567,Robo a negocio
+362,2025-06-02,10:49:36,Moreno Ortiz Juana Leticia,48,Chihuahua,Juárez,-106.4083,31.7484,Desaparición forzada
+363,2025-03-16,13:47:03,Reyes Valdez Gonzalo,57,Chihuahua,Chihuahua,-106.1625,28.5963,Violencia intrafamiliar
+364,2025-05-10,15:05:44,Soto Luna Andrea,57,Nuevo León,Monterrey,-100.3689,25.679,Narcomenudeo
+365,2025-11-03,06:41:20,Medina Aguilar Rocío Yadira,45,Jalisco,Guadalajara,-103.3571,20.7173,Amenazas
+366,2025-02-21,11:32:17,Cruz Ibarra Armando,23,Campeche,Carmen,-91.8702,18.6283,Defraudación fiscal
+367,2025-03-15,01:37:25,Méndez Ruiz Andrea,42,Estado de México,Nezahualcóyotl,-98.935,19.3873,Defraudación fiscal
+368,2025-06-27,12:04:35,Díaz López César Alfonso,74,Guerrero,Acapulco de Juárez,-99.8573,16.9185,Desaparición forzada
+369,2025-08-12,15:04:47,Morales Álvarez José Luis,63,Jalisco,Zapopan,-103.4031,20.7442,Toma de caseta
+370,2025-06-03,00:29:33,Ibarra Castillo Marco Antonio Manuel,39,Veracruz,Xalapa,-96.9085,19.5256,Daño a propiedad ajena
+371,2025-01-27,00:43:44,Salazar Torres Ximena,72,Estado de México,Naucalpan de Juárez,-99.2065,19.4488,Daño a propiedad ajena
+372,2025-12-30,06:46:29,Vargas Méndez Manuel Manuel,77,San Luis Potosí,San Luis Potosí,-101.0274,22.1641,Robo a negocio
+373,2025-04-30,23:02:47,Aguilar Valdez Beatriz,72,Estado de México,Ecatepec de Morelos,-99.0728,19.5692,Toma de caseta
+374,2025-02-17,03:13:42,Ibarra Aguilar Hugo Ramón,77,Guanajuato,León,-101.6904,21.1589,Homicidio
+375,2025-11-09,07:18:04,Flores Vargas Francisca Lucía,67,Jalisco,Puerto Vallarta,-105.2096,20.6862,Robo de vehículo
+376,2025-05-28,11:25:38,Aguilar Ramos Rosa Fernanda,66,Chihuahua,Juárez,-106.4391,31.6886,Extorsión
+377,2025-01-30,12:55:23,Cervantes Ramos Óscar Adrián,76,Puebla,Puebla,-98.1941,19.0046,Daño a propiedad ajena
+378,2025-03-12,17:15:10,Álvarez Aguilar Yolanda Elizabeth,49,Chihuahua,Chihuahua,-106.0794,28.6025,Extorsión
+379,2025-08-31,18:48:41,Montes Moreno Gustavo,54,Michoacán,Uruapan,-102.0612,19.4221,Amenazas
+380,2025-04-28,07:46:26,Rodríguez Cárdenas Marco Antonio,69,Ciudad de México,Cuauhtémoc,-99.134,19.4323,Extorsión
+381,2025-03-13,21:46:16,Gutiérrez Romero Luis Armando,63,Baja California,Ensenada,-116.6054,31.8119,Desaparición forzada
+382,2025-04-22,15:02:36,Cruz Estrada Elizabeth,25,Estado de México,Ecatepec de Morelos,-99.0098,19.5926,Secuestro
+383,2025-10-09,23:50:20,Ramírez Peña Gloria,75,Quintana Roo,Solidaridad,-87.0405,20.6487,Portación ilegal de arma
+384,2025-12-15,20:13:53,Ramos González Carlos Juan Carlos,46,Estado de México,Nezahualcóyotl,-99.0069,19.4458,Robo de hidrocarburo
+385,2025-06-16,13:45:49,Medina Hernández Beatriz,58,Estado de México,Naucalpan de Juárez,-99.2543,19.4896,Robo a negocio
+386,2025-02-01,15:55:16,Ibarra Guzmán Josefina,29,Chiapas,Tuxtla Gutiérrez,-93.0864,16.7531,Robo a transeúnte
+387,2025-05-18,19:11:59,Gutiérrez Guerrero Lorena Ximena,36,Baja California,Ensenada,-116.6019,31.8713,Robo a casa habitación
+388,2025-07-10,00:55:27,Montes Velázquez Arturo,71,Veracruz,Xalapa,-96.9084,19.5484,Violencia intrafamiliar
+389,2025-12-29,19:33:39,Ríos López Lorena Daniela,45,Estado de México,Ecatepec de Morelos,-99.0311,19.6469,Portación ilegal de arma
+390,2025-04-24,21:58:24,Cárdenas Peña Erika,35,Jalisco,Zapopan,-103.3682,20.708,Acoso
+391,2025-06-16,20:17:42,Ramírez Montes Mauricio,19,Quintana Roo,Benito Juárez,-86.8234,21.1094,Violencia intrafamiliar
+392,2025-08-31,03:01:40,Luna Torres Roberto Fernando,53,Baja California,Mexicali,-115.3887,32.6639,Toma de caseta
+393,2025-03-22,00:32:56,Peña Vega Gabriela,26,Yucatán,Mérida,-89.6453,20.9528,Robo a negocio
+394,2025-12-29,16:41:18,Romero Reyes Lucía Carmen,64,Estado de México,Ecatepec de Morelos,-98.9808,19.6107,Robo a casa habitación
+395,2025-05-16,05:52:14,Vázquez Hernández Julio,61,Estado de México,Naucalpan de Juárez,-99.2243,19.4419,Robo a transeúnte
+396,2025-02-25,01:16:50,Vega Castillo Erika Rosa,74,Michoacán,Uruapan,-102.0675,19.3996,Secuestro
+397,2025-03-18,13:37:45,Martínez Soto Regina,39,Quintana Roo,Benito Juárez,-86.8084,21.1098,Extorsión
+398,2025-03-27,04:37:07,Montes Domínguez Alfonso Eduardo,45,Sonora,Cajeme,-109.9246,27.4323,Robo a casa habitación
+399,2025-10-06,12:30:51,Rodríguez Jiménez Claudia Gabriela,25,Veracruz,Veracruz,-96.1044,19.1258,Acoso
+400,2025-02-04,07:32:10,Gómez Vega Marco Antonio,63,Sonora,Cajeme,-109.9273,27.4913,Robo a casa habitación
+401,2025-04-25,10:42:15,Hernández Castillo Carlos,29,Estado de México,Naucalpan de Juárez,-99.2679,19.4523,Robo a negocio
+402,2025-01-27,14:40:10,Castillo Moreno Hugo,49,Guanajuato,León,-101.6781,21.1584,Daño a propiedad ajena
+403,2025-01-25,00:04:23,Soto Cárdenas Alejandro,65,Guanajuato,Celaya,-100.8364,20.5308,Violencia intrafamiliar
+404,2025-10-12,04:28:25,Soto Espinosa Jorge,51,Sonora,Hermosillo,-110.906,29.0704,Homicidio
+405,2025-07-13,09:51:19,Gómez Morales Santiago,31,Sinaloa,Culiacán,-107.42,24.8336,Extorsión
+406,2025-12-01,17:30:00,Lara Reyes Josefina,24,Veracruz,Xalapa,-96.9243,19.5619,Robo a casa habitación
+407,2025-09-23,02:09:21,Soto Romero Alberto,65,Michoacán,Uruapan,-102.0127,19.4265,Narcomenudeo
+408,2025-01-05,21:29:30,Ruiz Ríos Norma,24,Coahuila,Torreón,-103.4644,25.5455,Acoso
+409,2025-06-30,02:33:59,Lara Hernández Manuel Edgar,66,Chihuahua,Chihuahua,-106.1275,28.669,Amenazas
+410,2025-03-19,15:27:50,Castillo Orozco Silvia,79,Jalisco,Guadalajara,-103.3311,20.7069,Extorsión
+411,2025-08-24,10:52:25,Ramírez Mendoza Victoria,21,Aguascalientes,Aguascalientes,-102.3181,21.946,Daño a propiedad ajena
+412,2025-07-25,15:22:26,Guerrero Cruz Francisco Edgar,33,Campeche,Campeche,-90.5632,19.8603,Narcomenudeo
+413,2025-10-14,00:02:09,Orozco Carrillo Rafael Antonio,23,Baja California,Ensenada,-116.5587,31.8568,Robo de hidrocarburo
+414,2025-09-14,19:47:23,Vázquez Salazar Jesús Adrián,58,Sonora,Cajeme,-109.9563,27.5204,Desaparición forzada
+415,2025-04-11,15:03:32,Lara Guerrero Marisol Alicia,26,Estado de México,Toluca,-99.6097,19.343,Extorsión
+416,2025-02-23,04:49:28,Luna Cruz Antonio,47,Sinaloa,Culiacán,-107.3824,24.7994,Portación ilegal de arma
+417,2025-12-15,23:45:33,Lara Ramírez Gabriela,41,Estado de México,Toluca,-99.6621,19.2807,Robo a transeúnte
+418,2025-02-19,03:28:20,Salazar González Josefina Lucía,30,Puebla,Puebla,-98.2638,19.0671,Fraude
+419,2025-07-15,00:49:57,Navarro Maldonado Vanessa,63,Chihuahua,Juárez,-106.4752,31.7463,Robo a casa habitación
+420,2025-11-20,09:42:58,Ríos Velázquez Julio Mario,18,Chiapas,Tuxtla Gutiérrez,-93.0676,16.7716,Secuestro
+421,2025-10-12,21:23:56,Velázquez Ibarra Alicia Daniela,47,Ciudad de México,Cuauhtémoc,-99.1421,19.4186,Portación ilegal de arma
+422,2025-10-25,10:16:58,Carrillo López María Carmen,60,Sinaloa,Mazatlán,-106.4719,23.2433,Amenazas
+423,2025-12-11,12:11:39,Pérez Pérez María Carmen Beatriz,35,Baja California,Tijuana,-117.0462,32.5436,Toma de caseta
+424,2025-08-15,20:59:25,Montes López Esperanza Adriana,63,Estado de México,Toluca,-99.6574,19.3338,Robo a casa habitación
+425,2025-09-18,10:20:46,Medina Sánchez Juan Carlos Óscar,69,Nuevo León,Guadalupe,-100.2469,25.7097,Portación ilegal de arma
+426,2025-07-31,23:14:36,Ibarra Guzmán Victoria Alicia,73,Puebla,Puebla,-98.2412,19.0334,Toma de caseta
+427,2025-02-28,22:47:14,Valdez Cárdenas Francisca,18,Michoacán,Uruapan,-102.0479,19.3992,Acoso
+428,2025-06-21,14:45:59,Gutiérrez Maldonado Lucía Alicia,44,Veracruz,Xalapa,-96.908,19.557,Narcomenudeo
+429,2025-01-04,05:24:11,Cervantes Pérez Jorge César,34,Chihuahua,Chihuahua,-106.0522,28.6392,Portación ilegal de arma
+430,2025-01-24,21:13:07,Vargas Velázquez Juana Adriana,33,Guerrero,Acapulco de Juárez,-99.8214,16.8461,Toma de caseta
+431,2025-05-05,13:49:36,Moreno Montes Luis,29,Baja California,Mexicali,-115.3781,32.6886,Violencia intrafamiliar
+432,2025-07-28,19:51:26,Ibarra Domínguez Roberto,56,Ciudad de México,Gustavo A. Madero,-99.1213,19.5006,Toma de caseta
+433,2025-01-31,11:34:31,Espinosa Vargas Fernanda Margarita,27,Campeche,Carmen,-91.8319,18.6378,Defraudación fiscal
+434,2025-08-28,08:18:29,Jiménez Reyes Ximena,22,Guanajuato,León,-101.6932,21.1552,Amenazas
+435,2025-12-30,11:26:42,Martínez Gómez Lorena Yadira,37,Sonora,Cajeme,-109.9021,27.466,Robo a casa habitación
+436,2025-01-27,10:26:19,Valdez Jiménez Jorge Fernando,69,Oaxaca,Oaxaca de Juárez,-96.706,17.0425,Robo a casa habitación
+437,2025-02-02,11:42:17,Aguilar García Francisca,44,Nuevo León,Monterrey,-100.3021,25.6389,Violencia intrafamiliar
+438,2025-07-09,09:09:13,Méndez Castillo Rosa,42,Estado de México,Toluca,-99.6153,19.3162,Toma de caseta
+439,2025-12-23,05:57:45,Vega Vázquez Erika Alejandra,21,Coahuila,Saltillo,-101.0255,25.4584,Toma de caseta
+440,2025-04-10,09:59:16,Ortiz Cárdenas Silvia Marisol,28,Quintana Roo,Benito Juárez,-86.8273,21.1205,Desaparición forzada
+441,2025-03-21,10:24:17,Cárdenas Cervantes Julio,37,Jalisco,Guadalajara,-103.3507,20.6272,Defraudación fiscal
+442,2025-06-21,02:11:19,Reyes Martínez Felipe,55,Yucatán,Mérida,-89.5721,20.9516,Fraude
+443,2025-03-21,16:14:11,Maldonado Rodríguez Yadira Isabel,59,Guanajuato,Irapuato,-101.3707,20.6727,Daño a propiedad ajena
+444,2025-08-07,05:38:52,García Aguilar Fernanda Martha,43,Tabasco,Centro,-92.8991,18.0261,Defraudación fiscal
+445,2025-11-04,14:18:16,Valdez Ruiz Juana Leticia,52,Baja California,Mexicali,-115.368,32.6537,Fraude
+446,2025-06-08,00:01:51,Ramos Gutiérrez Alejandra,54,Coahuila,Torreón,-103.4183,25.5445,Narcomenudeo
+447,2025-01-20,18:41:37,Cruz Maldonado Francisco Adrián,46,Sinaloa,Mazatlán,-106.4211,23.2209,Robo a negocio
+448,2025-10-14,00:29:59,Ruiz Aguilar Rocío,22,Guanajuato,León,-101.7187,21.1789,Extorsión
+449,2025-06-11,11:29:35,Ríos Maldonado Esteban,57,Chihuahua,Juárez,-106.4306,31.7268,Narcomenudeo
+450,2025-12-14,21:05:12,Gómez Castillo Alfonso Arturo,56,Veracruz,Xalapa,-96.9095,19.5801,Acoso
+451,2025-05-01,05:46:19,López Valdez Claudia Yadira,70,San Luis Potosí,San Luis Potosí,-100.9699,22.2169,Toma de caseta
+452,2025-08-24,00:45:44,Ibarra Espinosa Francisco,49,Jalisco,Puerto Vallarta,-105.225,20.6258,Portación ilegal de arma
+453,2025-05-26,03:13:51,Hernández Reyes Patricia,38,Chiapas,Tuxtla Gutiérrez,-93.1548,16.706,Defraudación fiscal
+454,2025-04-16,10:29:33,López Salazar Esperanza Irma,54,Oaxaca,Oaxaca de Juárez,-96.685,17.0659,Portación ilegal de arma
+455,2025-11-25,05:28:13,García Navarro Juana,18,Ciudad de México,Gustavo A. Madero,-99.1398,19.4913,Defraudación fiscal
+456,2025-01-13,22:31:16,Romero Ríos Yolanda Gloria,22,Estado de México,Naucalpan de Juárez,-99.22,19.4895,Portación ilegal de arma
+457,2025-12-02,15:52:34,Cruz Lara Adriana,24,Nuevo León,Guadalupe,-100.2296,25.7155,Violencia intrafamiliar
+458,2025-11-27,22:35:14,Ríos Ríos Jorge,32,Ciudad de México,Cuauhtémoc,-99.143,19.4409,Robo de vehículo
+459,2025-10-20,03:02:38,Castillo Díaz Karla,75,Sonora,Cajeme,-109.8859,27.5293,Robo a transeúnte
+460,2025-05-03,14:42:04,Moreno Vega Marco Antonio Julio,29,Campeche,Carmen,-91.8446,18.618,Portación ilegal de arma
+461,2025-05-31,23:21:16,Moreno Estrada Paola María Carmen,59,Quintana Roo,Solidaridad,-87.0991,20.6488,Extorsión
+462,2025-05-23,11:31:27,Ruiz Ríos Guadalupe Karla,24,Puebla,Puebla,-98.2048,19.0095,Homicidio
+463,2025-11-16,14:13:26,Torres Salazar Pedro,34,Quintana Roo,Benito Juárez,-86.8267,21.1547,Narcomenudeo
+464,2025-03-23,09:48:55,Castillo Aguilar Juan Carlos José Luis,47,Jalisco,Puerto Vallarta,-105.2288,20.6335,Desaparición forzada
+465,2025-01-13,12:47:31,Cárdenas Ramos Daniela Alejandra,64,Guanajuato,Celaya,-100.8252,20.536,Robo a casa habitación
+466,2025-06-24,03:08:57,Ibarra Ortiz Sofía Yadira,25,Oaxaca,Oaxaca de Juárez,-96.7106,17.0491,Narcomenudeo
+467,2025-09-29,19:43:31,Sánchez Méndez Teresa,66,Guanajuato,Celaya,-100.8445,20.5394,Narcomenudeo
+468,2025-01-16,03:44:24,Medina Ruiz Adrián César,70,Baja California,Tijuana,-116.9078,32.4928,Toma de caseta
+469,2025-11-14,09:33:20,Vega Lara Arturo Iván,38,Sinaloa,Culiacán,-107.3892,24.8138,Narcomenudeo
+470,2025-04-03,16:09:57,Ríos Moreno Raúl Alfonso,56,Nuevo León,Monterrey,-100.3392,25.726,Robo a negocio
+471,2025-09-01,17:22:01,Ruiz García Héctor Jorge,56,Jalisco,Zapopan,-103.3816,20.687,Violencia intrafamiliar
+472,2025-10-11,14:25:26,Montes López Martha,67,Campeche,Campeche,-90.487,19.8603,Robo a transeúnte
+473,2025-08-27,15:28:45,Ruiz Hernández Miguel Ángel,36,Ciudad de México,Iztapalapa,-99.0573,19.3979,Homicidio
+474,2025-04-22,10:28:40,López Ortiz Francisco Santiago,62,San Luis Potosí,San Luis Potosí,-100.9919,22.1886,Daño a propiedad ajena
+475,2025-06-09,12:32:51,Cervantes López Javier,54,Nuevo León,Monterrey,-100.3418,25.7173,Extorsión
+476,2025-10-06,13:54:39,Orozco Ortiz Guadalupe Guadalupe,53,Baja California,Tijuana,-116.9892,32.4629,Violencia intrafamiliar
+477,2025-03-08,00:25:17,Estrada Maldonado Verónica Martha,27,Veracruz,Xalapa,-96.9327,19.555,Robo a casa habitación
+478,2025-05-13,16:36:16,Ramos Peña Rocío,74,Jalisco,Guadalajara,-103.2914,20.6788,Robo a negocio
+479,2025-02-01,04:58:05,Moreno Lara Carmen Alejandra,77,Ciudad de México,Gustavo A. Madero,-99.0859,19.4898,Robo a negocio
+480,2025-03-20,05:45:02,García Cárdenas Manuel,66,Estado de México,Naucalpan de Juárez,-99.2056,19.4888,Robo a casa habitación
+481,2025-07-11,05:34:53,Vargas Ríos Victoria Gloria,53,Veracruz,Xalapa,-96.8899,19.5703,Robo de vehículo
+482,2025-03-13,06:07:38,Velázquez Vázquez Teresa Isabel,24,Jalisco,Zapopan,-103.3624,20.7267,Violencia intrafamiliar
+483,2025-04-10,04:02:24,Navarro Cervantes Ramón,42,Michoacán,Morelia,-101.2099,19.6908,Robo de vehículo
+484,2025-12-23,07:09:12,Ríos Guerrero Josefina,40,Estado de México,Nezahualcóyotl,-98.9329,19.4566,Desaparición forzada
+485,2025-04-03,07:29:44,Hernández Montes Fernanda,48,Chihuahua,Chihuahua,-106.1789,28.6447,Acoso
+486,2025-12-30,08:36:52,Velázquez Gómez Teresa Silvia,24,Sonora,Cajeme,-109.9306,27.4327,Robo de hidrocarburo
+487,2025-06-20,10:49:05,Espinosa Mendoza Alfonso Gabriel,52,Chiapas,Tuxtla Gutiérrez,-93.0784,16.7661,Violencia intrafamiliar
+488,2025-02-22,16:36:15,Gómez Carrillo Marisol,37,Veracruz,Xalapa,-96.9012,19.5684,Portación ilegal de arma
+489,2025-05-26,20:50:16,Guerrero Ríos Norma,78,Guanajuato,León,-101.6765,21.0985,Toma de caseta
+490,2025-08-17,16:21:32,Ríos Álvarez Gerardo Sergio,43,Jalisco,Puerto Vallarta,-105.2379,20.6941,Desaparición forzada
+491,2025-05-28,16:13:29,Flores Pérez Andrea,32,Ciudad de México,Cuauhtémoc,-99.1222,19.4405,Acoso
+492,2025-03-08,13:57:42,Moreno Sánchez Irma Lorena,53,Sinaloa,Mazatlán,-106.385,23.2388,Robo de vehículo
+493,2025-01-19,09:38:31,Ríos Flores Gustavo,55,Nuevo León,Guadalupe,-100.1838,25.672,Desaparición forzada
+494,2025-06-22,04:36:56,Salazar Méndez Erika,63,Ciudad de México,Gustavo A. Madero,-99.1367,19.4783,Fraude
+495,2025-05-30,15:03:04,Maldonado Montes Carmen,41,Campeche,Carmen,-91.8006,18.6238,Robo a transeúnte
+496,2025-12-25,02:56:02,Valdez Rodríguez Yolanda Vanessa,36,Ciudad de México,Gustavo A. Madero,-99.1184,19.4781,Extorsión
+497,2025-06-19,17:55:42,Ruiz Vega Irma Andrea,64,Tamaulipas,Reynosa,-98.2631,26.1112,Portación ilegal de arma
+498,2025-12-16,17:48:16,Navarro Torres Fernando,64,Oaxaca,Oaxaca de Juárez,-96.7399,17.0843,Robo de hidrocarburo
+499,2025-07-15,03:35:45,Orozco López Ana María,56,Sonora,Cajeme,-109.9368,27.5294,Fraude
+500,2025-04-02,18:39:27,Reyes Morales Esteban Mario,55,Yucatán,Mérida,-89.5837,20.9646,Narcomenudeo
+501,2025-08-19,14:27:24,Montes Meza Margarita,49,Estado de México,Ecatepec de Morelos,-99.0104,19.5584,Daño a propiedad ajena
+502,2025-05-15,04:08:12,García Cárdenas Adolfo Gabriel,22,Ciudad de México,Gustavo A. Madero,-99.1146,19.5127,Defraudación fiscal
+503,2025-11-28,13:12:22,Ríos Pacheco Karla,26,Oaxaca,Oaxaca de Juárez,-96.7346,17.0709,Portación ilegal de arma
+504,2025-06-10,09:52:10,Maldonado Ramos Óscar,49,Ciudad de México,Iztapalapa,-99.0288,19.3732,Narcomenudeo
+505,2025-11-18,01:29:15,Vázquez Gutiérrez Verónica,68,Quintana Roo,Solidaridad,-87.0828,20.6758,Secuestro
+506,2025-03-08,17:48:20,Maldonado Montes Miriam,29,Chihuahua,Chihuahua,-106.141,28.6664,Secuestro
+507,2025-12-01,05:00:02,Cárdenas Pérez Alejandra Guadalupe,60,Michoacán,Morelia,-101.2376,19.6871,Robo a negocio
+508,2025-09-10,12:14:17,Velázquez Torres Carmen,22,Jalisco,Guadalajara,-103.3396,20.6635,Portación ilegal de arma
+509,2025-01-26,17:48:00,Ríos Guerrero Victoria Regina,73,Ciudad de México,Iztapalapa,-99.0796,19.4056,Defraudación fiscal
+510,2025-02-14,23:15:56,Carrillo Nava Iván,68,Tabasco,Centro,-92.9011,17.988,Amenazas
+511,2025-02-08,15:24:24,Valdez Peña Fernanda,35,Baja California,Tijuana,-116.9534,32.4983,Homicidio
+512,2025-03-16,14:54:31,Guerrero Castillo Josefina Beatriz,25,Estado de México,Nezahualcóyotl,-99.01,19.4364,Defraudación fiscal
+513,2025-08-01,10:30:08,Padilla Reyes Benjamín,60,Baja California,Mexicali,-115.4134,32.687,Robo a transeúnte
+514,2025-11-26,04:12:36,Salazar Méndez Claudia Paulina,79,Puebla,Puebla,-98.2242,19.0277,Amenazas
+515,2025-04-14,05:48:41,Ramos López Esperanza,74,Ciudad de México,Gustavo A. Madero,-99.0908,19.5091,Amenazas
+516,2025-06-27,04:57:31,Padilla Sares Arturo,62,Baja California,Tijuana,-116.975,32.5235,Robo a transeúnte
+517,2025-01-22,12:46:09,Cervantes Medina Natalia Valeria,61,Coahuila,Torreón,-103.4325,25.5353,Robo de hidrocarburo
+518,2025-01-23,12:38:28,Morales Cabrera Jesús Gonzalo,42,Estado de México,Nezahualcóyotl,-99.0111,19.4571,Extorsión
+519,2025-03-24,00:34:03,Flores Ramos Nancy,45,Guerrero,Acapulco de Juárez,-99.8346,16.9055,Robo a negocio
+520,2025-07-02,10:17:50,Gutiérrez Domínguez Ana María,49,Guanajuato,Irapuato,-101.3261,20.6842,Toma de caseta
+521,2025-08-16,08:23:53,Padilla Guerrero Antonio,44,Baja California,Ensenada,-116.5576,31.7574,Narcomenudeo
+522,2025-04-04,03:32:44,Lara Cárdenas Mario,22,Jalisco,Puerto Vallarta,-105.252,20.6704,Daño a propiedad ajena
+523,2025-10-27,08:21:09,Medina Solis Jorge Marco Antonio,53,Chihuahua,Chihuahua,-106.1424,28.6644,Narcomenudeo
+524,2025-06-21,00:28:05,Sares Ibarra Sofía Leticia,34,Veracruz,Veracruz,-96.1557,19.1453,Violencia intrafamiliar
+525,2025-01-25,01:56:02,Solis Moreno Camila Marisol,77,Coahuila,Saltillo,-101.0291,25.4531,Toma de caseta
+526,2025-09-05,17:41:20,Ríos Hernández Gonzalo,23,Veracruz,Veracruz,-96.1067,19.1629,Secuestro
+527,2025-05-02,19:10:25,Reyes Cárdenas Yolanda Marisol,31,Chiapas,Tuxtla Gutiérrez,-93.081,16.7656,Robo a casa habitación
+528,2025-07-14,15:11:44,Rosales Rosales Edgar,41,Estado de México,Naucalpan de Juárez,-99.2145,19.448,Secuestro
+529,2025-09-03,00:52:04,Sánchez Montes Guadalupe,57,Estado de México,Ecatepec de Morelos,-99.0096,19.5665,Robo de hidrocarburo
+530,2025-03-27,05:31:46,Vázquez Moreno Rosa Yolanda,59,Ciudad de México,Gustavo A. Madero,-99.0933,19.5371,Robo a casa habitación
+531,2025-04-30,06:10:56,Solis Espinosa Adriana,45,Estado de México,Ecatepec de Morelos,-98.9833,19.6338,Violencia intrafamiliar
+532,2025-07-26,00:48:16,Sánchez Cárdenas Gabriela Irma,75,Estado de México,Nezahualcóyotl,-98.9352,19.3999,Toma de caseta
+533,2025-03-26,17:52:45,Medina Romero Margarita Brenda,54,Estado de México,Toluca,-99.6293,19.3193,Narcomenudeo
+534,2025-12-15,19:11:48,Díaz Vázquez Lucía Martha,65,Sonora,Hermosillo,-110.9495,29.0521,Robo a negocio
+535,2025-08-28,22:03:59,Domínguez Padilla Leticia Alejandra,55,Quintana Roo,Solidaridad,-87.0252,20.6783,Violencia intrafamiliar
+536,2025-05-30,04:42:59,Sares Gutiérrez Montserrat Regina,35,Veracruz,Veracruz,-96.1317,19.1737,Homicidio
+537,2025-01-06,11:26:34,Maldonado Domínguez Miriam Paola,80,Chihuahua,Juárez,-106.4011,31.6827,Acoso
+538,2025-02-17,22:21:44,Ríos González Beatriz,44,Querétaro,Querétaro,-100.3462,20.5804,Robo a transeúnte
+539,2025-03-20,00:09:18,Medina Medina Carlos Diego,29,Guanajuato,León,-101.7017,21.1324,Robo a transeúnte
+540,2025-05-21,03:54:19,Ramos Cruz Irma,62,Baja California,Tijuana,-116.9789,32.5326,Homicidio
+541,2025-10-17,01:52:02,Méndez Navarro Adrián Salvador,39,Coahuila,Saltillo,-100.9506,25.4072,Acoso
+542,2025-06-27,15:12:39,Estrada López Manuel Roberto,47,Puebla,Puebla,-98.241,18.9919,Extorsión
+543,2025-07-06,10:01:55,Vega Ruiz Isabel Gloria,74,Ciudad de México,Cuauhtémoc,-99.1465,19.4307,Narcomenudeo
+544,2025-09-04,18:25:46,Guzmán Salazar Aldo,25,Sonora,Hermosillo,-110.9042,29.0768,Defraudación fiscal
+545,2025-07-22,15:20:53,Gómez Maldonado Roberto Ignacio,54,Sonora,Cajeme,-109.95,27.5221,Fraude
+546,2025-08-05,06:20:40,Martínez Torres Enrique,48,Tabasco,Centro,-92.953,17.947,Homicidio
+547,2025-01-17,15:30:15,Vázquez Vega Daniela Teresa,18,Baja California,Mexicali,-115.4073,32.6457,Violencia intrafamiliar
+548,2025-04-13,11:26:13,Maldonado Domínguez Rafael,57,Michoacán,Morelia,-101.2026,19.7316,Extorsión
+549,2025-11-28,04:55:05,Medina Nava Iván Jorge,64,Puebla,Puebla,-98.2325,18.9968,Defraudación fiscal
+550,2025-03-02,06:21:20,Flores Sánchez Miriam,25,Guanajuato,Celaya,-100.8206,20.5238,Acoso
+551,2025-08-11,03:45:05,Ríos Carrillo Nancy,21,Guanajuato,Irapuato,-101.3484,20.6662,Defraudación fiscal
+552,2025-03-07,22:17:55,Ruiz Méndez Sergio Rodrigo,41,Yucatán,Mérida,-89.6633,20.9398,Robo a transeúnte
+553,2025-07-29,16:57:18,Morales Ríos Juan Carlos,70,Quintana Roo,Benito Juárez,-86.8011,21.1248,Robo a transeúnte
+554,2025-12-30,00:31:36,Peña Cruz Ana María,57,Jalisco,Puerto Vallarta,-105.2539,20.6933,Secuestro
+555,2025-06-25,10:26:02,Maldonado Díaz Yadira Elizabeth,53,Guerrero,Acapulco de Juárez,-99.8542,16.8825,Robo a negocio
+556,2025-01-16,06:58:13,Guerrero Álvarez Araceli Isabel,18,Guanajuato,León,-101.6255,21.0831,Homicidio
+557,2025-05-01,09:39:03,Jiménez Medina Miriam,70,San Luis Potosí,San Luis Potosí,-101.0438,22.1525,Narcomenudeo
+558,2025-11-14,11:34:17,Guerrero Ramos Silvia Yolanda,72,Sinaloa,Culiacán,-107.3672,24.7949,Narcomenudeo
+559,2025-11-15,23:29:27,Solis Navarro Leonardo,51,Estado de México,Ecatepec de Morelos,-98.9947,19.6461,Secuestro
+560,2025-03-19,15:11:02,Castillo Vargas Miriam Daniela,28,Tabasco,Centro,-92.9113,17.9795,Secuestro
+561,2025-01-13,01:52:52,Carrillo Padilla Pedro,47,Campeche,Carmen,-91.8275,18.6173,Narcomenudeo
+562,2025-07-14,23:20:39,Vázquez Hernández Juana,25,Campeche,Campeche,-90.527,19.8199,Robo a transeúnte
+563,2025-02-13,07:38:24,Estrada Sánchez Diana Fernanda,54,Estado de México,Ecatepec de Morelos,-99.0167,19.6028,Amenazas
+564,2025-09-24,13:38:02,Maldonado Valdez César,50,Guerrero,Acapulco de Juárez,-99.889,16.9054,Desaparición forzada
+565,2025-01-11,03:17:39,Méndez Sánchez Sofía,38,Nuevo León,Guadalupe,-100.2142,25.6676,Robo de vehículo
+566,2025-02-27,14:22:30,Salazar Cervantes Óscar,52,Yucatán,Mérida,-89.6019,20.9905,Robo a transeúnte
+567,2025-11-07,07:39:41,Torres Vázquez Patricia Diana,51,Querétaro,Querétaro,-100.4168,20.5405,Toma de caseta
+568,2025-08-17,11:18:29,Méndez García Leticia,55,Chihuahua,Juárez,-106.4202,31.7416,Robo a transeúnte
+569,2025-06-28,19:02:07,Pérez Cabrera Ricardo Javier,36,Estado de México,Ecatepec de Morelos,-99.0789,19.5555,Robo de hidrocarburo
+570,2025-12-18,12:46:51,Nava Ruiz Mario Mario,62,Ciudad de México,Iztapalapa,-99.0263,19.3499,Robo a transeúnte
+571,2025-03-21,13:32:00,Cabrera Ruiz Ignacio,38,Tabasco,Centro,-92.8818,17.9513,Robo de vehículo
+572,2025-07-28,12:20:26,Cervantes Vargas Adrián,26,Coahuila,Saltillo,-100.9763,25.4662,Violencia intrafamiliar
+573,2025-01-05,01:35:27,Medina Velázquez Ricardo Mario,70,Chihuahua,Chihuahua,-106.1646,28.591,Toma de caseta
+574,2025-06-12,23:01:35,Reyes Espinosa Leonardo Héctor,25,Nuevo León,Guadalupe,-100.2175,25.6757,Robo a casa habitación
+575,2025-07-18,21:02:17,Orozco Ríos Regina Brenda,72,Aguascalientes,Aguascalientes,-102.257,21.8665,Robo a negocio
+576,2025-07-30,16:50:14,Vega Ibarra Eduardo,49,Chihuahua,Chihuahua,-106.1382,28.6079,Desaparición forzada
+577,2025-07-06,02:41:16,Domínguez López Ana María,20,Michoacán,Uruapan,-102.077,19.4161,Extorsión
+578,2025-12-17,13:58:21,Méndez Estrada Karla Gabriela,51,Chihuahua,Juárez,-106.3981,31.6633,Acoso
+579,2025-05-11,12:52:19,Torres Aguilar Camila,36,Baja California,Ensenada,-116.6314,31.8499,Secuestro
+580,2025-06-09,10:02:42,Padilla Castillo Benjamín Gonzalo,40,Nuevo León,Guadalupe,-100.2169,25.6791,Narcomenudeo
+581,2025-05-27,05:13:47,Pérez Vargas Daniela Valeria,34,Sonora,Hermosillo,-110.9747,29.1012,Daño a propiedad ajena
+582,2025-07-17,03:32:12,Ramos Meza Montserrat Leticia,80,Chiapas,Tuxtla Gutiérrez,-93.0948,16.7084,Desaparición forzada
+583,2025-04-17,19:15:29,Gutiérrez López Teresa Sofía,31,Chihuahua,Chihuahua,-106.1241,28.6425,Amenazas
+584,2025-10-15,02:54:01,Guerrero Ramos Martha Guadalupe,65,Guanajuato,Irapuato,-101.3339,20.7067,Extorsión
+585,2025-08-23,14:25:33,Lara Orozco Brenda,76,Baja California,Ensenada,-116.6508,31.8733,Defraudación fiscal
+586,2025-08-26,12:33:42,González Ibarra Ricardo Héctor,72,Tabasco,Centro,-92.9452,17.9994,Amenazas
+587,2025-01-18,17:20:15,López López Beatriz Daniela,69,Michoacán,Morelia,-101.1802,19.7249,Narcomenudeo
+588,2025-10-07,00:08:30,Lara Peña Salvador,64,Baja California,Tijuana,-116.9508,32.51,Extorsión
+589,2025-08-16,17:31:26,Espinosa Cervantes Rafael,41,Ciudad de México,Iztapalapa,-99.0569,19.3599,Amenazas
+590,2025-04-16,14:53:19,Velázquez Flores Mauricio Miguel Ángel,53,Jalisco,Guadalajara,-103.367,20.6886,Robo de hidrocarburo
+591,2025-11-17,01:35:33,Rosales López Jorge,74,Veracruz,Veracruz,-96.1468,19.1703,Homicidio
+592,2025-10-08,00:52:39,Pérez Vázquez Lorena Isabel,58,Estado de México,Nezahualcóyotl,-98.9659,19.4764,Narcomenudeo
+593,2025-09-29,23:20:06,Sares Ibarra Fernando Sergio,28,Guerrero,Acapulco de Juárez,-99.8157,16.8365,Defraudación fiscal
+594,2025-01-12,22:24:30,Cervantes Ramos Rafael,20,Chiapas,Tuxtla Gutiérrez,-93.1035,16.7749,Robo a casa habitación
+595,2025-05-06,08:58:19,Cárdenas Flores María Carmen Teresa,51,Baja California,Mexicali,-115.3788,32.6153,Fraude
+596,2025-04-22,06:35:53,Velázquez Pacheco Carlos,31,San Luis Potosí,San Luis Potosí,-100.948,22.1383,Desaparición forzada
+597,2025-10-19,22:09:17,Maldonado Sares Sofía,44,Chiapas,Tuxtla Gutiérrez,-93.0951,16.7482,Robo a transeúnte
+598,2025-05-24,23:52:26,Pérez Ramos Verónica,80,Michoacán,Uruapan,-102.0171,19.4499,Toma de caseta
+599,2025-10-07,06:07:51,Navarro Moreno Esteban,58,Puebla,Puebla,-98.2732,19.0531,Amenazas
+600,2025-01-27,12:55:30,Cárdenas Aguilar Camila,39,Sinaloa,Culiacán,-107.4384,24.8017,Defraudación fiscal
+601,2025-02-01,09:56:34,Montes Solis Iván,22,Tabasco,Centro,-92.9185,17.9965,Robo de vehículo
+602,2025-01-10,23:17:53,Maldonado Pérez Patricia,54,Yucatán,Mérida,-89.5969,20.9556,Robo de hidrocarburo
+603,2025-07-07,16:51:17,Ortiz Álvarez Rocío,24,Aguascalientes,Aguascalientes,-102.3298,21.874,Defraudación fiscal
+604,2025-02-05,18:12:14,Guerrero Ríos Patricia,51,Guanajuato,Irapuato,-101.3163,20.6562,Robo de hidrocarburo
+605,2025-11-15,17:25:07,Flores Sares Adrián Gonzalo,47,Sonora,Hermosillo,-110.9499,29.057,Defraudación fiscal
+606,2025-10-05,10:14:13,Martínez Sánchez Alejandra,76,Sinaloa,Mazatlán,-106.4236,23.2883,Secuestro
+607,2025-11-13,22:00:06,Morales Jiménez Verónica Camila,40,Jalisco,Puerto Vallarta,-105.2497,20.6754,Extorsión
+608,2025-07-10,00:58:59,Ruiz Jiménez Karla,75,Campeche,Campeche,-90.557,19.8758,Robo a casa habitación
+609,2025-06-30,14:49:05,Guerrero Meza Diego Ignacio,74,Aguascalientes,Aguascalientes,-102.3081,21.8508,Amenazas
+610,2025-07-27,12:07:12,García Jiménez Rodrigo Santiago,23,Campeche,Campeche,-90.5105,19.8761,Daño a propiedad ajena
+611,2025-01-12,18:55:48,Sares Sánchez David,53,Guanajuato,Celaya,-100.8517,20.565,Daño a propiedad ajena
+612,2025-01-12,21:30:35,Nava Sares Josefina Martha,28,Ciudad de México,Cuauhtémoc,-99.1569,19.4588,Desaparición forzada
+613,2025-11-07,18:28:13,Cervantes Gómez Gustavo Ricardo,30,Ciudad de México,Gustavo A. Madero,-99.1318,19.4832,Defraudación fiscal
+614,2025-02-22,18:40:53,Ríos Romero Alejandra Camila,55,Jalisco,Guadalajara,-103.3608,20.6713,Toma de caseta
+615,2025-06-16,08:35:09,Vega Domínguez Lilia Erika,41,Sinaloa,Culiacán,-107.376,24.7588,Amenazas
+616,2025-02-11,20:52:40,Torres Pacheco Elizabeth,19,Ciudad de México,Iztapalapa,-99.0544,19.3657,Acoso
+617,2025-03-26,09:20:46,Ríos Maldonado Marco Antonio Gabriel,48,Tamaulipas,Reynosa,-98.2988,26.0785,Violencia intrafamiliar
+618,2025-01-10,00:42:52,Romero Padilla Vanessa,50,Michoacán,Uruapan,-102.0371,19.4017,Robo de vehículo
+619,2025-05-16,17:22:42,Pacheco Ríos Karla Mariana,54,Baja California,Ensenada,-116.5829,31.7779,Acoso
+620,2025-08-27,04:15:18,Álvarez Ruiz Rodrigo,51,Puebla,Puebla,-98.2692,19.0239,Narcomenudeo
+621,2025-05-29,15:38:38,Maldonado Solis Victoria Diana,43,Baja California,Mexicali,-115.3528,32.694,Robo a casa habitación
+622,2025-09-21,10:12:10,Gutiérrez Mendoza Fernanda,79,Jalisco,Guadalajara,-103.319,20.7029,Defraudación fiscal
+623,2025-11-21,02:21:51,Romero Orozco Ana María,67,Sonora,Cajeme,-109.921,27.4829,Extorsión
+624,2025-12-12,01:42:06,Vázquez Reyes Salvador,69,Yucatán,Mérida,-89.5707,20.9575,Amenazas
+625,2025-01-15,10:29:19,Lara Maldonado Verónica,57,Sinaloa,Culiacán,-107.413,24.85,Robo a transeúnte
+626,2025-07-07,04:00:10,Castillo Domínguez Jorge,52,Aguascalientes,Aguascalientes,-102.3078,21.9315,Toma de caseta
+627,2025-04-12,04:16:53,Vázquez Navarro Pedro Ignacio,63,Yucatán,Mérida,-89.6386,21.0012,Narcomenudeo
+628,2025-04-24,09:29:02,Ibarra Solis Francisca Valeria,61,Aguascalientes,Aguascalientes,-102.2512,21.8829,Robo de vehículo
+629,2025-10-05,22:58:50,Valdez Salazar Ana María,69,Estado de México,Toluca,-99.6068,19.3403,Robo a negocio
+630,2025-11-16,04:56:17,Soto Navarro Rocío Yadira,70,Guanajuato,León,-101.6221,21.1477,Violencia intrafamiliar
+631,2025-12-07,16:15:35,Álvarez Ríos María Carmen Beatriz,75,Guerrero,Acapulco de Juárez,-99.8072,16.8978,Acoso
+632,2025-08-20,18:52:27,Castillo Flores Edgar Salvador,44,Baja California,Tijuana,-116.962,32.5211,Robo a negocio
+633,2025-06-14,01:40:20,Lara Cervantes Aldo Javier,79,San Luis Potosí,San Luis Potosí,-100.9373,22.1906,Robo a casa habitación
+634,2025-07-03,00:36:02,Guzmán Lara Brenda,63,Quintana Roo,Benito Juárez,-86.8506,21.1964,Robo a casa habitación
+635,2025-03-15,19:07:40,Guzmán Cabrera Claudia,74,Guanajuato,Celaya,-100.8649,20.5113,Defraudación fiscal
+636,2025-04-27,22:31:29,Mendoza Ibarra Ignacio Armando,46,Veracruz,Xalapa,-96.8866,19.5592,Homicidio
+637,2025-08-25,04:08:14,Sares Martínez Gonzalo Daniel,78,Baja California,Ensenada,-116.6628,31.8599,Amenazas
+638,2025-06-18,19:05:19,Rodríguez García Adriana,30,Estado de México,Toluca,-99.6037,19.3386,Extorsión
+639,2025-10-26,08:27:11,Rosales Flores Beatriz,24,Veracruz,Xalapa,-96.8869,19.5642,Portación ilegal de arma
+640,2025-08-29,11:29:31,Domínguez Salazar Miguel Ángel,75,Campeche,Carmen,-91.8376,18.6259,Robo a casa habitación
+641,2025-05-24,01:11:40,Castillo Flores Guadalupe Marisol,33,Quintana Roo,Benito Juárez,-86.8707,21.1316,Extorsión
+642,2025-11-02,19:30:52,Aguilar Guerrero Gerardo,42,Veracruz,Xalapa,-96.8884,19.5574,Robo de hidrocarburo
+643,2025-03-02,23:02:02,Jiménez Sánchez Alfonso,19,Coahuila,Torreón,-103.3831,25.5465,Robo a negocio
+644,2025-04-18,05:17:00,Luna Espinosa Lucía,61,Oaxaca,Oaxaca de Juárez,-96.7214,17.04,Amenazas
+645,2025-06-23,00:26:26,Meza Martínez Martha Sofía,48,Baja California,Mexicali,-115.4874,32.6151,Robo a negocio
+646,2025-10-06,00:08:05,Morales Rodríguez Gustavo Esteban,63,Sinaloa,Culiacán,-107.3682,24.8228,Robo a transeúnte
+647,2025-02-12,05:34:52,Castillo Luna César Aldo,32,Chihuahua,Juárez,-106.3933,31.6964,Robo a casa habitación
+648,2025-11-05,17:33:47,Guerrero Luna Vanessa,43,Quintana Roo,Benito Juárez,-86.8478,21.1415,Extorsión
+649,2025-11-05,14:59:05,Cárdenas Rodríguez Araceli Gloria,37,Chiapas,Tuxtla Gutiérrez,-93.0674,16.7454,Robo a negocio
+650,2025-07-01,07:48:15,Ríos Cervantes Edgar,49,Oaxaca,Oaxaca de Juárez,-96.6839,17.0714,Narcomenudeo
+651,2025-10-27,15:31:01,Salazar García Lucía Esperanza,38,Coahuila,Saltillo,-101.0083,25.3973,Robo de vehículo
+652,2025-10-23,10:04:47,González Pérez Adrián,37,Tabasco,Centro,-92.9118,17.9336,Robo a transeúnte
+653,2025-10-11,06:36:19,Pacheco González Julio,78,Aguascalientes,Aguascalientes,-102.3344,21.9456,Extorsión
+654,2025-11-08,05:05:08,Díaz Vázquez Julio,51,Sonora,Cajeme,-109.9176,27.4823,Robo a negocio
+655,2025-01-23,17:40:19,Maldonado Orozco Yadira,45,Coahuila,Torreón,-103.3967,25.553,Daño a propiedad ajena
+656,2025-06-14,12:47:33,Montes Soto Emanuel Pedro,61,Campeche,Campeche,-90.5777,19.8508,Secuestro
+657,2025-12-20,17:13:06,Torres Orozco Diego Pedro,58,Nuevo León,Monterrey,-100.2825,25.6745,Robo de hidrocarburo
+658,2025-12-22,12:01:35,Gómez Mendoza Gerardo,19,Tamaulipas,Reynosa,-98.2357,26.0932,Violencia intrafamiliar
+659,2025-09-29,17:10:27,Cárdenas Mendoza Julio,27,Baja California,Ensenada,-116.5673,31.8244,Toma de caseta
+660,2025-10-04,09:57:32,Velázquez Álvarez Benjamín,58,Veracruz,Xalapa,-96.8982,19.5791,Narcomenudeo
+661,2025-07-24,19:49:56,Ramírez Navarro Patricia,21,Baja California,Tijuana,-116.9617,32.4845,Fraude
+662,2025-04-02,17:52:04,González Cárdenas Emanuel Mario,68,Estado de México,Toluca,-99.6332,19.3164,Extorsión
+663,2025-07-14,23:35:59,González Romero Patricia Marisol,59,Estado de México,Naucalpan de Juárez,-99.2083,19.4505,Amenazas
+664,2025-09-08,00:50:50,Pérez Cervantes Isabel,24,Sonora,Cajeme,-109.8905,27.4449,Robo a transeúnte
+665,2025-03-26,09:28:56,Aguilar Hernández Javier Emanuel,55,Michoacán,Uruapan,-102.0239,19.4212,Acoso
+666,2025-01-02,08:33:32,Reyes Lara Ximena,71,Campeche,Carmen,-91.7948,18.6182,Extorsión
+667,2025-05-08,12:27:44,Mendoza Lara Jesús Marco Antonio,36,Coahuila,Torreón,-103.4586,25.5536,Extorsión
+668,2025-03-25,04:25:04,Velázquez Domínguez Gloria Diana,73,Sonora,Hermosillo,-110.9377,29.0221,Desaparición forzada
+669,2025-04-15,19:06:42,Méndez Cárdenas César Mario,27,Quintana Roo,Solidaridad,-87.099,20.6082,Fraude
+670,2025-03-31,20:38:04,Jiménez Rosales Sofía,70,Jalisco,Guadalajara,-103.3177,20.6747,Desaparición forzada
+671,2025-02-26,08:24:38,Mendoza Montes Iván,60,Baja California,Ensenada,-116.5604,31.8406,Robo a casa habitación
+672,2025-01-09,10:22:13,Sares Nava Claudia Francisca,65,Chihuahua,Chihuahua,-106.1033,28.6432,Toma de caseta
+673,2025-03-17,06:20:49,Gutiérrez Pacheco Diego,23,Veracruz,Xalapa,-96.9298,19.5213,Secuestro
+674,2025-01-11,21:55:47,González Pacheco Armando Luis,32,San Luis Potosí,San Luis Potosí,-100.9973,22.1883,Portación ilegal de arma
+675,2025-07-29,16:45:14,Rodríguez Castillo Jorge Emanuel,68,Quintana Roo,Benito Juárez,-86.8562,21.1845,Robo de hidrocarburo
+676,2025-02-01,12:49:30,Vargas Álvarez Paulina,25,Chiapas,Tuxtla Gutiérrez,-93.091,16.7206,Extorsión
+677,2025-04-12,01:36:08,Estrada Jiménez Rafael,36,Estado de México,Naucalpan de Juárez,-99.2607,19.4612,Toma de caseta
+678,2025-10-11,08:02:52,Luna Jiménez Eduardo,80,Veracruz,Xalapa,-96.9382,19.5325,Robo a casa habitación
+679,2025-04-02,14:26:26,Domínguez Cervantes Alejandra,42,Tamaulipas,Reynosa,-98.3063,26.0758,Robo a transeúnte
+680,2025-01-10,14:36:45,Mendoza Álvarez Edgar Mario,60,Tabasco,Centro,-92.8872,17.9833,Defraudación fiscal
+681,2025-01-27,19:04:20,Salazar Castillo Rodrigo,57,Veracruz,Xalapa,-96.8819,19.5246,Extorsión
+682,2025-04-28,01:38:47,Méndez Gutiérrez Julio Miguel Ángel,59,Veracruz,Veracruz,-96.1606,19.2029,Robo a transeúnte
+683,2025-05-05,15:16:03,Vargas Luna Alfonso Óscar,24,Campeche,Campeche,-90.5366,19.8543,Daño a propiedad ajena
+684,2025-06-11,15:19:52,Gutiérrez Orozco Erika Carolina,34,Chiapas,Tuxtla Gutiérrez,-93.1166,16.7789,Defraudación fiscal
+685,2025-09-14,08:50:54,Ruiz Hernández Salvador,68,Michoacán,Uruapan,-102.0031,19.4546,Secuestro
+686,2025-07-16,15:59:55,Cervantes Ríos Karla Ximena,67,Estado de México,Ecatepec de Morelos,-99.0236,19.6352,Homicidio
+687,2025-03-25,01:38:18,Salazar Mendoza Claudia,49,Ciudad de México,Iztapalapa,-99.0588,19.3926,Robo a transeúnte
+688,2025-12-14,05:55:29,Estrada Espinosa Alejandro,27,Michoacán,Morelia,-101.1567,19.7394,Robo a negocio
+689,2025-01-26,02:20:03,Vega Ortiz Yadira,63,Chiapas,Tuxtla Gutiérrez,-93.0828,16.7234,Narcomenudeo
+690,2025-08-02,04:17:10,Peña Moreno Rafael,46,Guanajuato,Celaya,-100.8312,20.5292,Acoso
+691,2025-10-03,08:57:13,Rodríguez Cervantes Iván,78,Estado de México,Ecatepec de Morelos,-99.0373,19.5844,Portación ilegal de arma
+692,2025-01-05,04:23:04,Salazar Valdez Beatriz,51,Chihuahua,Chihuahua,-106.0891,28.5807,Homicidio
+693,2025-10-06,23:43:40,Soto Soto Juana,35,Sinaloa,Mazatlán,-106.4735,23.2913,Defraudación fiscal
+694,2025-03-04,18:45:35,Cervantes Cárdenas Julio Ricardo,42,Chihuahua,Chihuahua,-106.1759,28.6217,Fraude
+695,2025-09-01,02:01:22,Méndez Guzmán Lilia,51,Estado de México,Ecatepec de Morelos,-99.0622,19.5834,Homicidio
+696,2025-01-07,00:46:05,Romero Ruiz Araceli,49,Estado de México,Toluca,-99.6488,19.3026,Narcomenudeo
+697,2025-12-20,23:55:33,Domínguez Cervantes Mauricio,32,Sonora,Cajeme,-109.9575,27.4622,Desaparición forzada
+698,2025-04-19,10:38:27,Moreno Ramos Ignacio,47,Quintana Roo,Solidaridad,-87.0403,20.6237,Extorsión
+699,2025-01-29,01:38:20,Nava Sares Carolina,64,Baja California,Mexicali,-115.4673,32.6623,Amenazas
+700,2025-08-22,02:50:48,Reyes Castillo Victoria Sofía,66,Veracruz,Xalapa,-96.8949,19.5904,Portación ilegal de arma
+701,2025-11-24,06:18:23,Espinosa Cabrera Fernando Manuel,34,Michoacán,Uruapan,-102.076,19.4491,Acoso
+702,2025-02-27,09:16:10,Reyes Hernández Ricardo,76,Guanajuato,Irapuato,-101.3029,20.7182,Daño a propiedad ajena
+703,2025-06-03,04:35:14,Reyes Padilla Diego,48,Sinaloa,Mazatlán,-106.4608,23.2779,Amenazas
+704,2025-10-23,20:31:05,Ortiz Sánchez Arturo,24,Veracruz,Xalapa,-96.9077,19.5909,Acoso
+705,2025-02-09,23:32:55,Rodríguez Torres Lucía Andrea,26,Guanajuato,Celaya,-100.8742,20.5668,Daño a propiedad ajena
+706,2025-05-30,00:52:14,Orozco Medina Paulina Rocío,69,Sonora,Cajeme,-109.9462,27.4851,Robo de hidrocarburo
+707,2025-12-13,19:40:52,Ibarra Morales Fernando Sergio,79,Quintana Roo,Solidaridad,-87.0931,20.6683,Amenazas
+708,2025-12-25,07:42:10,Gutiérrez Rodríguez Paulina Alicia,49,Baja California,Tijuana,-117.0276,32.5246,Portación ilegal de arma
+709,2025-12-12,17:01:43,Cabrera Ruiz Daniela,20,Ciudad de México,Gustavo A. Madero,-99.1328,19.4703,Robo a casa habitación
+710,2025-07-03,13:20:22,Pacheco Padilla Alfonso Alejandro,75,Querétaro,Querétaro,-100.3214,20.5949,Acoso
+711,2025-09-02,09:46:00,Reyes Reyes Edgar,45,Nuevo León,Monterrey,-100.3012,25.6582,Violencia intrafamiliar
+712,2025-11-04,08:19:34,Morales Padilla Yadira,45,Michoacán,Uruapan,-102.0596,19.4594,Violencia intrafamiliar
+713,2025-08-26,19:00:15,Domínguez Navarro Ignacio,48,Estado de México,Toluca,-99.6172,19.3151,Robo a negocio
+714,2025-06-28,21:45:15,López Flores Paulina,68,Guanajuato,Celaya,-100.8625,20.5081,Extorsión
+715,2025-09-30,22:58:40,Medina Cruz Adrián,65,Sinaloa,Mazatlán,-106.4773,23.2555,Extorsión
+716,2025-04-20,06:54:52,García Ramírez Lucía,77,Jalisco,Guadalajara,-103.3727,20.6268,Portación ilegal de arma
+717,2025-05-28,09:38:29,Navarro Montes Raúl,74,Chihuahua,Chihuahua,-106.0594,28.5821,Homicidio
+718,2025-08-21,21:10:15,Cruz Valdez Esteban,46,Guanajuato,León,-101.7029,21.1334,Robo a negocio
+719,2025-09-20,14:50:33,Vega Moreno Gabriela,70,Baja California,Ensenada,-116.5738,31.8904,Portación ilegal de arma
+720,2025-07-17,07:05:50,Domínguez Vargas Esperanza Miriam,71,Oaxaca,Oaxaca de Juárez,-96.7345,17.0739,Robo a transeúnte
+721,2025-12-09,02:29:56,Pacheco Pérez Gloria Victoria,60,Nuevo León,Guadalupe,-100.206,25.6576,Robo a transeúnte
+722,2025-09-26,09:13:38,Morales Ibarra Ramón,61,Chihuahua,Chihuahua,-106.1729,28.6277,Toma de caseta
+723,2025-07-06,00:45:38,Sánchez Ríos Carmen Teresa,39,Jalisco,Guadalajara,-103.3607,20.6392,Toma de caseta
+724,2025-11-17,06:31:12,Guerrero Solis Ismael Edgar,26,Quintana Roo,Solidaridad,-87.0864,20.6083,Narcomenudeo
+725,2025-03-08,21:49:43,Ortiz Domínguez Lilia Carmen,55,Jalisco,Puerto Vallarta,-105.2729,20.6329,Amenazas
+726,2025-02-16,19:33:50,Medina Ríos Erika Camila,41,Veracruz,Veracruz,-96.1755,19.1524,Homicidio
+727,2025-04-14,20:39:52,Vargas Hernández Julio,70,Jalisco,Zapopan,-103.3854,20.7399,Homicidio
+728,2025-05-22,00:45:30,Díaz Domínguez Ximena,46,Estado de México,Toluca,-99.6561,19.3251,Secuestro
+729,2025-02-06,04:15:13,Cervantes Luna Marco Antonio Esteban,34,Oaxaca,Oaxaca de Juárez,-96.7392,17.0833,Toma de caseta
+730,2025-12-17,10:25:28,Cabrera Espinosa Leticia,80,Estado de México,Nezahualcóyotl,-98.9829,19.3863,Fraude
+731,2025-08-25,08:54:43,Peña Maldonado Guadalupe Leticia,25,Sonora,Cajeme,-109.9033,27.4376,Homicidio
+732,2025-12-14,21:59:10,García Rosales Carlos Daniel,62,Chiapas,Tuxtla Gutiérrez,-93.0649,16.7103,Amenazas
+733,2025-07-07,07:21:59,Vázquez Maldonado Leticia,75,Estado de México,Nezahualcóyotl,-98.9542,19.3869,Acoso
+734,2025-03-15,16:38:45,Padilla Solis Adolfo Juan Carlos,24,Campeche,Campeche,-90.5254,19.8614,Robo de hidrocarburo
+735,2025-12-28,10:29:54,Soto Rodríguez Gabriel,69,Campeche,Campeche,-90.4909,19.8133,Amenazas
+736,2025-12-04,14:09:49,Cárdenas García Leticia,69,Jalisco,Puerto Vallarta,-105.2337,20.642,Defraudación fiscal
+737,2025-07-27,16:30:26,López Pérez Eduardo Emanuel,73,Quintana Roo,Benito Juárez,-86.8629,21.1227,Robo de hidrocarburo
+738,2025-12-23,07:42:10,Vargas Ramírez Enrique Ricardo,54,Coahuila,Saltillo,-100.9495,25.4184,Toma de caseta
+739,2025-05-14,16:23:17,Méndez Maldonado Margarita,28,Quintana Roo,Solidaridad,-87.0216,20.6433,Robo a casa habitación
+740,2025-04-07,17:08:30,Orozco Peña José Luis,35,Sonora,Cajeme,-109.9413,27.4414,Daño a propiedad ajena
+741,2025-04-16,11:45:41,Padilla Romero Gabriel Emanuel,78,Campeche,Campeche,-90.5665,19.8205,Violencia intrafamiliar
+742,2025-01-12,18:09:13,Valdez Ibarra Armando,65,Jalisco,Guadalajara,-103.3119,20.6575,Desaparición forzada
+743,2025-08-06,09:21:16,Espinosa Vargas Daniela Lorena,61,Michoacán,Uruapan,-102.0027,19.4077,Homicidio
+744,2025-12-24,19:22:18,Rosales Sánchez Gabriel Enrique,34,Nuevo León,Guadalupe,-100.2016,25.6517,Robo a negocio
+745,2025-11-28,07:44:41,Velázquez Ortiz Iván Guillermo,61,Tabasco,Centro,-92.8845,17.9317,Toma de caseta
+746,2025-10-23,01:32:59,Aguilar López Daniela Lilia,25,Baja California,Ensenada,-116.5967,31.8577,Robo a negocio
+747,2025-03-25,22:21:12,Ríos Lara Gabriela Alicia,59,Puebla,Puebla,-98.2445,19.0246,Narcomenudeo
+748,2025-01-11,12:25:17,Rodríguez López Carolina Norma,37,Guanajuato,Irapuato,-101.3363,20.6564,Homicidio
+749,2025-03-31,18:58:52,Guerrero Díaz Ramón,57,Querétaro,Querétaro,-100.3883,20.5531,Secuestro
+750,2025-11-11,01:33:27,Ramírez López Antonio,36,Quintana Roo,Benito Juárez,-86.8397,21.1927,Robo de hidrocarburo
+751,2025-12-09,03:30:40,Pérez Pérez Gustavo,36,Nuevo León,Guadalupe,-100.2002,25.7028,Extorsión
+752,2025-05-27,22:18:21,Ramos Morales Lucía,53,Baja California,Ensenada,-116.6173,31.7573,Robo de hidrocarburo
+753,2025-11-14,19:20:09,Vázquez López Gabriel Jesús,43,Campeche,Carmen,-91.8383,18.5935,Amenazas
+754,2025-08-20,10:42:49,Martínez Méndez Hugo,20,Puebla,Puebla,-98.2461,19.0363,Robo de hidrocarburo
+755,2025-11-21,10:03:38,Ruiz Padilla Lilia,70,Veracruz,Veracruz,-96.1078,19.1207,Acoso
+756,2025-11-23,03:30:15,Martínez Moreno Karla Yolanda,55,Estado de México,Ecatepec de Morelos,-99.0076,19.6357,Narcomenudeo
+757,2025-12-06,22:56:10,López Hernández Valeria Irma,75,Sinaloa,Mazatlán,-106.3835,23.2623,Amenazas
+758,2025-09-20,13:43:00,Ibarra Vargas Verónica Silvia,46,Estado de México,Ecatepec de Morelos,-99.0258,19.6362,Toma de caseta
+759,2025-11-08,21:20:31,Aguilar Valdez Isabel,73,Querétaro,Querétaro,-100.3771,20.6234,Portación ilegal de arma
+760,2025-02-24,03:51:00,Salazar Guerrero Karla Natalia,54,Oaxaca,Oaxaca de Juárez,-96.7388,17.0521,Robo de hidrocarburo
+761,2025-12-02,08:23:19,López Sares Antonio,32,Sinaloa,Culiacán,-107.4312,24.8039,Robo a transeúnte
+762,2025-11-30,11:01:41,Ortiz Luna Raúl Salvador,48,Sonora,Cajeme,-109.8896,27.4937,Robo a transeúnte
+763,2025-04-14,14:55:47,Maldonado Ríos Montserrat Irma,67,Tamaulipas,Reynosa,-98.2892,26.052,Fraude
+764,2025-01-22,20:49:35,Espinosa Jiménez Elizabeth,74,Jalisco,Guadalajara,-103.2887,20.6264,Narcomenudeo
+765,2025-04-30,22:20:30,López Morales Raúl,71,Baja California,Ensenada,-116.6701,31.8,Homicidio
+766,2025-09-19,03:51:53,Cruz Díaz Carlos,55,Estado de México,Toluca,-99.666,19.3108,Homicidio
+767,2025-08-15,01:25:17,Sánchez Martínez Adrián José Luis,55,Puebla,Puebla,-98.2539,19.0167,Portación ilegal de arma
+768,2025-05-31,22:55:27,Navarro Vargas David,73,Baja California,Mexicali,-115.4785,32.691,Robo de hidrocarburo
+769,2025-02-06,23:04:41,Méndez Orozco Eduardo,22,Estado de México,Naucalpan de Juárez,-99.2076,19.4798,Toma de caseta
+770,2025-08-02,18:30:58,Valdez Hernández María Carmen,68,Ciudad de México,Cuauhtémoc,-99.1308,19.4525,Toma de caseta
+771,2025-05-23,21:47:33,Jiménez Gutiérrez Alejandra Silvia,24,Guanajuato,Celaya,-100.8239,20.5645,Toma de caseta
+772,2025-03-22,01:33:50,Mendoza Meza Marco Antonio,23,Guanajuato,León,-101.7106,21.0911,Portación ilegal de arma
+773,2025-03-26,19:51:54,Peña Álvarez Patricia,74,Tabasco,Centro,-92.9024,18.0247,Desaparición forzada
+774,2025-11-13,08:32:45,Flores Montes Miguel Ángel,47,Quintana Roo,Benito Juárez,-86.8612,21.1309,Extorsión
+775,2025-06-12,09:31:42,Espinosa Sares Sergio Miguel Ángel,43,Aguascalientes,Aguascalientes,-102.3175,21.8878,Toma de caseta
+776,2025-07-14,09:37:34,Pérez Montes Adrián,57,Chihuahua,Juárez,-106.4196,31.7004,Robo de hidrocarburo
+777,2025-12-03,23:36:10,Luna Flores Claudia,78,Estado de México,Nezahualcóyotl,-99.0015,19.4605,Robo a transeúnte
+778,2025-06-21,19:08:39,Vargas Mendoza Gonzalo Adrián,32,Michoacán,Morelia,-101.1655,19.701,Amenazas
+779,2025-11-06,05:35:30,Castillo Aguilar Diego,50,Yucatán,Mérida,-89.6206,20.9745,Robo de vehículo
+780,2025-10-14,21:40:32,Cervantes Gómez Alberto Manuel,56,Querétaro,Querétaro,-100.3931,20.561,Robo a transeúnte
+781,2025-08-30,22:56:01,Ruiz Valdez César Edgar,36,Chiapas,Tuxtla Gutiérrez,-93.1547,16.7301,Secuestro
+782,2025-11-01,17:17:39,Ríos Ramos Margarita Marisol,36,Jalisco,Zapopan,-103.4062,20.7398,Homicidio
+783,2025-03-20,20:09:06,Carrillo Ramos Patricia Lucía,40,Nuevo León,Monterrey,-100.3453,25.6302,Robo de vehículo
+784,2025-08-10,01:08:33,Nava Cruz Jorge Alejandro,37,Chihuahua,Juárez,-106.4645,31.6957,Daño a propiedad ajena
+785,2025-07-18,18:42:31,Gómez López Juana Victoria,78,Veracruz,Veracruz,-96.1688,19.1646,Robo de hidrocarburo
+786,2025-12-04,06:23:58,Vega Morales Raúl Manuel,77,Estado de México,Ecatepec de Morelos,-99.0602,19.5745,Acoso
+787,2025-04-23,05:06:49,Meza Gutiérrez Gabriela Juana,48,Baja California,Mexicali,-115.4611,32.6811,Robo de hidrocarburo
+788,2025-11-18,13:15:01,Rosales Ramos Liliana Esperanza,23,Estado de México,Ecatepec de Morelos,-99.0544,19.6202,Robo a transeúnte
+789,2025-02-23,03:15:37,Cruz Sánchez Esperanza Rosa,52,Tamaulipas,Reynosa,-98.3185,26.0588,Robo de vehículo
+790,2025-03-02,01:13:49,Estrada Ríos Montserrat Sofía,69,Veracruz,Xalapa,-96.9127,19.5577,Daño a propiedad ajena
+791,2025-10-23,20:55:10,Mendoza Torres Elizabeth,30,Sonora,Hermosillo,-110.9585,29.1015,Robo de hidrocarburo
+792,2025-10-15,17:17:01,Pacheco Ríos Lorena,66,Sonora,Cajeme,-109.8828,27.4839,Robo a transeúnte
+793,2025-08-21,06:28:49,Medina Meza Óscar,36,Jalisco,Guadalajara,-103.3613,20.6989,Defraudación fiscal
+794,2025-05-28,22:33:41,Luna Sares Mario Edgar,27,Coahuila,Torreón,-103.4102,25.5235,Defraudación fiscal
+795,2025-04-01,10:43:53,Rosales González Teresa,55,Jalisco,Zapopan,-103.4345,20.748,Acoso
+796,2025-12-06,07:11:10,Reyes Ortiz Salvador,63,Sinaloa,Culiacán,-107.3857,24.7699,Violencia intrafamiliar
+797,2025-04-24,11:59:20,Torres Guerrero Teresa Isabel,68,Nuevo León,Guadalupe,-100.2268,25.6611,Portación ilegal de arma
+798,2025-05-02,23:44:07,Morales Gómez Miguel Ángel,73,Jalisco,Zapopan,-103.424,20.7763,Acoso
+799,2025-03-19,22:42:34,Gutiérrez Nava Brenda Erika,27,Michoacán,Uruapan,-102.077,19.4536,Portación ilegal de arma
+800,2025-04-28,05:02:41,Domínguez Salazar Salvador Héctor,41,Chihuahua,Chihuahua,-106.1087,28.6753,Robo de hidrocarburo
+801,2025-12-15,01:53:38,Sánchez Rosales Raúl,21,Jalisco,Puerto Vallarta,-105.2226,20.6898,Desaparición forzada
+802,2025-06-25,00:15:08,Estrada Vázquez Miriam,70,Guanajuato,Irapuato,-101.3787,20.6663,Robo a negocio
+803,2025-01-10,01:49:45,Salazar Luna Vanessa,22,Aguascalientes,Aguascalientes,-102.2637,21.8716,Acoso
+804,2025-10-06,15:09:49,Domínguez Méndez Ramón Miguel Ángel,77,Guanajuato,Celaya,-100.8632,20.5593,Robo a negocio
+805,2025-06-07,12:36:33,Rosales Ibarra Ana María Fabiola,41,San Luis Potosí,San Luis Potosí,-101.0145,22.215,Robo de hidrocarburo
+806,2025-09-14,14:59:37,Pacheco Sares Carlos Ramón,70,Ciudad de México,Cuauhtémoc,-99.1611,19.4148,Homicidio
+807,2025-09-04,12:32:11,Espinosa Sares Norma Rosa,77,Sinaloa,Culiacán,-107.3673,24.8072,Extorsión
+808,2025-02-08,02:47:01,Méndez Gutiérrez Alejandra Valeria,77,Coahuila,Saltillo,-100.9864,25.4024,Amenazas
+809,2025-08-11,00:39:28,Cárdenas Soto Liliana,22,Chihuahua,Chihuahua,-106.0982,28.6316,Extorsión
+810,2025-05-01,09:24:30,Montes Cruz Sofía Guadalupe,67,Michoacán,Morelia,-101.2223,19.7013,Amenazas
+811,2025-09-17,10:47:54,Pérez Vázquez Juana,46,Tabasco,Centro,-92.9226,17.9742,Narcomenudeo
+812,2025-12-22,00:59:50,Maldonado Padilla Alfonso,56,Estado de México,Toluca,-99.651,19.3462,Defraudación fiscal
+813,2025-02-17,06:51:50,Navarro Ruiz Antonio,49,Aguascalientes,Aguascalientes,-102.2744,21.8502,Narcomenudeo
+814,2025-09-28,23:23:29,Rodríguez Ibarra Vanessa,53,Baja California,Tijuana,-116.8892,32.5455,Robo a casa habitación
+815,2025-09-26,05:29:54,Cabrera Cruz Diego,48,Jalisco,Puerto Vallarta,-105.2602,20.6783,Robo a transeúnte
+816,2025-03-07,05:54:23,González Ortiz Guadalupe Juana,62,Baja California,Tijuana,-116.8732,32.5268,Robo a casa habitación
+817,2025-02-04,11:39:52,Torres Martínez Ignacio David,80,Michoacán,Morelia,-101.2017,19.6789,Desaparición forzada
+818,2025-10-27,01:29:46,Cabrera Guzmán Rocío,20,Coahuila,Saltillo,-100.9362,25.4664,Robo a negocio
+819,2025-11-03,17:57:12,Rodríguez Estrada Adolfo,52,Campeche,Campeche,-90.4924,19.8164,Robo a casa habitación
+820,2025-10-13,03:18:57,García Romero Alberto César,67,Coahuila,Torreón,-103.3804,25.5313,Robo a casa habitación
+821,2025-05-20,12:40:51,Guzmán Cruz Claudia,72,Campeche,Carmen,-91.877,18.6718,Violencia intrafamiliar
+822,2025-12-05,09:55:14,López Cárdenas Gustavo,40,Veracruz,Veracruz,-96.1068,19.1372,Robo a casa habitación
+823,2025-07-21,12:40:10,Vázquez Salazar Brenda Araceli,26,Jalisco,Guadalajara,-103.3222,20.637,Narcomenudeo
+824,2025-05-26,17:39:25,Guzmán Ramos César Alberto,55,Tabasco,Centro,-92.9067,18.0163,Robo de vehículo
+825,2025-07-19,02:09:47,Méndez Díaz Victoria Andrea,71,Coahuila,Torreón,-103.4615,25.516,Violencia intrafamiliar
+826,2025-05-28,03:42:27,Ramírez Díaz Héctor Antonio,42,Michoacán,Uruapan,-102.0348,19.4207,Toma de caseta
+827,2025-03-28,21:19:16,Gutiérrez Medina Ismael,63,Veracruz,Xalapa,-96.9077,19.5907,Fraude
+828,2025-10-29,05:03:18,Gómez Moreno Camila Silvia,40,Sinaloa,Culiacán,-107.3908,24.7704,Defraudación fiscal
+829,2025-05-18,00:41:44,González Reyes Juan Carlos Daniel,43,Estado de México,Toluca,-99.6727,19.2637,Defraudación fiscal
+830,2025-01-16,14:49:29,Solis Cruz Manuel Adolfo,66,Baja California,Tijuana,-116.8553,32.4922,Robo de hidrocarburo
+831,2025-03-19,17:43:36,Ríos Guerrero Verónica,76,Coahuila,Torreón,-103.3964,25.5108,Secuestro
+832,2025-02-21,00:59:19,Mendoza Guzmán César,41,Chihuahua,Juárez,-106.4611,31.7458,Violencia intrafamiliar
+833,2025-12-27,12:13:52,Orozco Aguilar César Sergio,80,Tamaulipas,Reynosa,-98.2571,26.0376,Desaparición forzada
+834,2025-11-11,23:33:18,Luna García Victoria,45,Guerrero,Acapulco de Juárez,-99.8265,16.8205,Amenazas
+835,2025-04-28,01:57:03,Gutiérrez Cabrera Armando Gonzalo,31,Baja California,Mexicali,-115.3939,32.6016,Amenazas
+836,2025-11-14,00:06:18,Morales Vázquez Lilia,55,Baja California,Tijuana,-116.99,32.4898,Narcomenudeo
+837,2025-07-17,15:26:15,Ibarra Cruz Iván,21,Guanajuato,Celaya,-100.8753,20.5571,Robo a transeúnte
+838,2025-11-30,08:16:20,Luna Lara Alfonso,42,Baja California,Mexicali,-115.4801,32.6794,Robo a negocio
+839,2025-08-25,04:34:09,Cabrera Valdez Luis Edgar,72,Chihuahua,Chihuahua,-106.1719,28.602,Narcomenudeo
+840,2025-09-06,16:33:43,Ramírez Medina Leonardo Benjamín,19,Chihuahua,Juárez,-106.4466,31.6552,Toma de caseta
+841,2025-01-11,23:04:20,Méndez Estrada Gloria,36,Puebla,Puebla,-98.2382,19.0079,Violencia intrafamiliar
+842,2025-08-19,11:44:31,Álvarez Castillo Adolfo Luis,75,Ciudad de México,Gustavo A. Madero,-99.0901,19.5391,Fraude
+843,2025-05-11,08:43:22,Martínez Vega Armando Manuel,48,Ciudad de México,Iztapalapa,-99.059,19.4097,Extorsión
+844,2025-12-03,04:56:32,Salazar Reyes Julio,59,Ciudad de México,Gustavo A. Madero,-99.1239,19.4888,Homicidio
+845,2025-10-03,03:50:46,Álvarez Luna Adriana,40,Querétaro,Querétaro,-100.3461,20.5916,Extorsión
+846,2025-01-10,14:50:29,Ruiz Ríos Rocío,49,San Luis Potosí,San Luis Potosí,-100.9322,22.1854,Extorsión
+847,2025-12-19,18:41:50,Aguilar Meza Benjamín,24,Nuevo León,Guadalupe,-100.1968,25.6838,Homicidio
+848,2025-06-24,15:59:27,Pacheco Reyes Marisol Camila,41,Tabasco,Centro,-92.9049,17.9854,Fraude
+849,2025-11-15,20:48:24,Méndez Vázquez Daniel Sergio,21,Sinaloa,Culiacán,-107.4444,24.7899,Fraude
+850,2025-09-13,17:59:14,Cárdenas Díaz Norma,66,Ciudad de México,Iztapalapa,-99.0652,19.3484,Daño a propiedad ajena
+851,2025-09-09,17:54:10,Maldonado Peña Gerardo Antonio,34,Tamaulipas,Reynosa,-98.236,26.0722,Extorsión
+852,2025-01-25,10:38:33,Velázquez Rodríguez Edgar Sergio,27,Tabasco,Centro,-92.9267,17.9562,Acoso
+853,2025-08-03,09:15:51,Velázquez Nava Ximena,46,Ciudad de México,Cuauhtémoc,-99.1531,19.4067,Desaparición forzada
+854,2025-06-17,06:01:46,Cruz Sánchez Marco Antonio Rodrigo,56,Estado de México,Toluca,-99.6337,19.3056,Robo a casa habitación
+855,2025-01-01,00:27:22,Domínguez Gutiérrez Enrique Luis,45,Coahuila,Saltillo,-100.9937,25.3844,Daño a propiedad ajena
+856,2025-05-30,22:01:49,Domínguez Ramos Marisol,63,Puebla,Puebla,-98.1869,19.0798,Secuestro
+857,2025-05-14,19:16:08,Álvarez Maldonado Isabel,51,Puebla,Puebla,-98.1801,19.0359,Violencia intrafamiliar
+858,2025-08-11,08:56:07,Lara Padilla Mauricio David,30,Aguascalientes,Aguascalientes,-102.2993,21.9031,Narcomenudeo
+859,2025-06-29,21:51:47,Velázquez Vega Gloria Adriana,34,Nuevo León,Monterrey,-100.364,25.692,Toma de caseta
+860,2025-08-27,00:38:42,González Díaz Valeria,31,Estado de México,Ecatepec de Morelos,-99.0795,19.6197,Acoso
+861,2025-06-18,15:41:55,Torres Moreno Carlos,23,Veracruz,Veracruz,-96.1293,19.1937,Robo a casa habitación
+862,2025-02-23,13:27:04,Ruiz Hernández Miriam,23,Querétaro,Querétaro,-100.33,20.5532,Toma de caseta
+863,2025-12-13,03:40:18,Carrillo Flores Elizabeth,20,Jalisco,Guadalajara,-103.3194,20.7033,Amenazas
+864,2025-06-07,23:07:50,Cruz González Gabriela Marisol,18,Aguascalientes,Aguascalientes,-102.2964,21.9389,Secuestro
+865,2025-07-07,01:24:37,Vázquez Montes Hugo Daniel,41,Puebla,Puebla,-98.2768,19.0314,Daño a propiedad ajena
+866,2025-03-27,05:47:16,Pacheco Díaz Antonio,48,Sinaloa,Culiacán,-107.4443,24.7659,Narcomenudeo
+867,2025-04-13,15:31:14,Gutiérrez Peña María Carmen,58,Jalisco,Puerto Vallarta,-105.2457,20.6757,Secuestro
+868,2025-01-20,06:40:56,Valdez Martínez Javier,66,San Luis Potosí,San Luis Potosí,-100.9871,22.1642,Desaparición forzada
+869,2025-08-21,21:03:53,Carrillo Luna Iván Francisco,56,Ciudad de México,Gustavo A. Madero,-99.1044,19.51,Portación ilegal de arma
+870,2025-05-20,17:34:39,Aguilar Valdez Victoria Natalia,78,Estado de México,Ecatepec de Morelos,-99.0125,19.5832,Robo a casa habitación
+871,2025-02-25,15:54:06,Cárdenas González Daniel,49,Michoacán,Uruapan,-102.0124,19.3995,Desaparición forzada
+872,2025-06-19,14:39:29,Luna Ramos Margarita,60,Estado de México,Toluca,-99.6047,19.2604,Robo de hidrocarburo
+873,2025-05-06,20:55:07,Estrada Guerrero Margarita,43,Veracruz,Veracruz,-96.1179,19.1906,Robo a negocio
+874,2025-04-15,07:47:04,Vega Morales Vanessa Alejandra,69,Estado de México,Toluca,-99.6025,19.2963,Robo a casa habitación
+875,2025-10-17,01:45:08,Ríos Padilla Esteban,60,Michoacán,Morelia,-101.1506,19.6666,Toma de caseta
+876,2025-10-10,18:34:07,Ríos Montes Benjamín Alejandro,36,Sinaloa,Culiacán,-107.3597,24.7507,Fraude
+877,2025-07-05,15:41:14,Solis Luna Alejandra,73,Michoacán,Uruapan,-102.0248,19.4089,Robo de vehículo
+878,2025-04-18,03:55:10,Aguilar Domínguez Beatriz,56,Aguascalientes,Aguascalientes,-102.2768,21.9088,Acoso
+879,2025-03-16,05:46:52,Estrada Ramírez Esperanza Gloria,65,Tamaulipas,Reynosa,-98.2624,26.0339,Toma de caseta
+880,2025-06-17,23:45:16,Guzmán Gómez José Luis,73,Coahuila,Torreón,-103.4428,25.5076,Amenazas
+881,2025-11-20,01:27:36,Ibarra Montes Natalia,73,Nuevo León,Monterrey,-100.3267,25.6456,Portación ilegal de arma
+882,2025-04-30,09:28:51,Pérez Ruiz Mauricio,19,Veracruz,Xalapa,-96.9271,19.5294,Robo de hidrocarburo
+883,2025-11-24,15:39:56,Torres Cervantes Adolfo Arturo,62,Campeche,Campeche,-90.5238,19.801,Robo de vehículo
+884,2025-06-01,16:38:02,Vargas Pacheco Fernando,65,Tamaulipas,Reynosa,-98.2369,26.0319,Portación ilegal de arma
+885,2025-11-04,18:54:22,Sares Orozco Alicia Guadalupe,49,Nuevo León,Monterrey,-100.2842,25.7219,Robo a transeúnte
+886,2025-01-20,07:02:57,Maldonado Luna Diana Patricia,74,Nuevo León,Monterrey,-100.3102,25.725,Amenazas
+887,2025-01-07,11:59:28,Rosales Montes Adriana,39,Estado de México,Nezahualcóyotl,-99.0102,19.4705,Defraudación fiscal
+888,2025-03-31,05:46:36,Soto Aguilar Montserrat,40,Tabasco,Centro,-92.8881,17.977,Violencia intrafamiliar
+889,2025-03-24,22:15:06,Valdez Navarro Yadira,49,Tamaulipas,Reynosa,-98.2609,26.1177,Daño a propiedad ajena
+890,2025-09-30,19:14:15,Álvarez Ramírez Adriana Karla,54,Yucatán,Mérida,-89.6024,20.9239,Acoso
+891,2025-04-18,09:40:19,Cruz Cervantes Teresa Lilia,39,Ciudad de México,Gustavo A. Madero,-99.1263,19.5149,Robo de vehículo
+892,2025-08-25,13:55:59,Martínez Navarro Alberto,42,Chihuahua,Chihuahua,-106.1455,28.6392,Acoso
+893,2025-12-05,11:38:47,García Peña Irma Miriam,67,Ciudad de México,Cuauhtémoc,-99.1254,19.4098,Toma de caseta
+894,2025-04-24,16:26:46,Luna Gómez Iván Roberto,58,Michoacán,Uruapan,-102.016,19.4016,Robo a negocio
+895,2025-11-17,12:35:35,Méndez Méndez Erika,23,Chihuahua,Juárez,-106.3812,31.6809,Extorsión
+896,2025-03-25,18:57:48,Domínguez Salazar Gabriela,46,Baja California,Tijuana,-116.9029,32.5082,Homicidio
+897,2025-07-24,00:57:39,Maldonado Estrada Carmen,62,Quintana Roo,Benito Juárez,-86.8546,21.1496,Secuestro
+898,2025-11-29,13:40:02,Cervantes Meza Miriam Fernanda,77,Ciudad de México,Gustavo A. Madero,-99.112,19.5475,Robo de hidrocarburo
+899,2025-08-12,11:24:19,Meza González Luis,38,Estado de México,Naucalpan de Juárez,-99.2518,19.4908,Extorsión
+900,2025-10-23,00:36:46,Ríos Cervantes Gloria Gabriela,69,Estado de México,Toluca,-99.6553,19.2563,Defraudación fiscal
+901,2025-05-20,13:53:17,Martínez Velázquez Alberto,74,Quintana Roo,Solidaridad,-87.056,20.6154,Desaparición forzada
+902,2025-07-08,11:34:25,Valdez Sánchez Alejandro,60,Michoacán,Uruapan,-102.0044,19.4374,Extorsión
+903,2025-11-11,17:41:51,Salazar Medina Benjamín,61,Ciudad de México,Cuauhtémoc,-99.1271,19.4222,Violencia intrafamiliar
+904,2025-09-27,03:07:41,Sares Jiménez Felipe,62,Chihuahua,Chihuahua,-106.1654,28.6285,Defraudación fiscal
+905,2025-12-04,17:28:12,Ríos Mendoza Claudia,80,Michoacán,Morelia,-101.2473,19.6869,Homicidio
+906,2025-07-23,18:41:00,Castillo Montes Enrique Ramón,79,Querétaro,Querétaro,-100.3342,20.5789,Fraude
+907,2025-09-25,07:35:44,Pérez Sares Natalia Yadira,69,Coahuila,Saltillo,-101.0216,25.4591,Toma de caseta
+908,2025-12-08,11:58:06,Hernández Hernández Juan Carlos Mauricio,29,Baja California,Ensenada,-116.6731,31.7729,Acoso
+909,2025-04-29,12:20:09,Orozco Ríos Erika Paola,29,Coahuila,Saltillo,-100.9644,25.4491,Homicidio
+910,2025-07-12,09:00:37,Morales Díaz Roberto Esteban,63,Aguascalientes,Aguascalientes,-102.3012,21.9046,Robo a casa habitación
+911,2025-06-06,01:23:37,Navarro Guzmán Salvador Salvador,64,Baja California,Ensenada,-116.6929,31.8682,Defraudación fiscal
+912,2025-04-19,16:33:45,Gómez Velázquez Carmen,40,Campeche,Carmen,-91.7831,18.6476,Robo a casa habitación
+913,2025-04-10,14:54:16,Vázquez Álvarez Alberto Gonzalo,64,Baja California,Mexicali,-115.4652,32.6434,Daño a propiedad ajena
+914,2025-06-03,16:00:31,González Ibarra Rosa Yolanda,66,Sinaloa,Mazatlán,-106.4452,23.2458,Robo de vehículo
+915,2025-10-04,12:19:57,Hernández Vargas María Carmen Elizabeth,69,Campeche,Campeche,-90.5588,19.8129,Robo de vehículo
+916,2025-09-02,12:35:52,Gutiérrez Mendoza Fernanda Diana,24,Baja California,Tijuana,-116.9945,32.4693,Portación ilegal de arma
+917,2025-02-14,00:53:18,Cabrera Sánchez Marco Antonio,46,Sonora,Cajeme,-109.9097,27.489,Amenazas
+918,2025-08-03,02:04:30,Torres Morales Marco Antonio,44,Jalisco,Puerto Vallarta,-105.2242,20.6719,Portación ilegal de arma
+919,2025-01-07,06:45:12,Solis Morales César Hugo,55,Veracruz,Veracruz,-96.1025,19.2045,Robo de vehículo
+920,2025-05-29,08:31:34,Ibarra Vargas Salvador Ignacio,68,Michoacán,Uruapan,-102.0081,19.3847,Defraudación fiscal
+921,2025-11-12,02:46:13,Pérez Sares Natalia,33,Guanajuato,León,-101.6913,21.082,Fraude
+922,2025-06-28,06:20:12,García Torres Ximena,34,Aguascalientes,Aguascalientes,-102.3329,21.919,Defraudación fiscal
+923,2025-03-10,02:42:38,Peña Cárdenas Ximena Vanessa,77,Quintana Roo,Benito Juárez,-86.8706,21.1442,Desaparición forzada
+924,2025-08-04,05:24:44,Estrada Domínguez Fernanda Alicia,40,Jalisco,Puerto Vallarta,-105.238,20.6228,Extorsión
+925,2025-03-15,10:57:02,Cabrera Lara Pedro,73,Puebla,Puebla,-98.1802,19.0002,Daño a propiedad ajena
+926,2025-05-17,03:04:30,Álvarez Espinosa Valeria Martha,25,Jalisco,Puerto Vallarta,-105.2717,20.6445,Desaparición forzada
+927,2025-11-30,14:38:02,Moreno Pérez Beatriz Fabiola,68,Baja California,Mexicali,-115.4392,32.6823,Robo de vehículo
+928,2025-07-01,11:59:53,García Espinosa Alicia,57,Guanajuato,León,-101.6363,21.082,Portación ilegal de arma
+929,2025-07-10,15:37:09,García Salazar David,37,San Luis Potosí,San Luis Potosí,-100.9346,22.1826,Desaparición forzada
+930,2025-08-04,20:11:48,Ríos Álvarez Rodrigo,32,Jalisco,Puerto Vallarta,-105.2023,20.6903,Portación ilegal de arma
+931,2025-08-10,00:28:54,Espinosa Gómez Eduardo Alejandro,34,Estado de México,Toluca,-99.6671,19.2788,Amenazas
+932,2025-04-09,21:42:33,Medina Velázquez David,21,Sinaloa,Mazatlán,-106.392,23.211,Secuestro
+933,2025-11-21,21:55:32,Sánchez Rodríguez Julio,55,Quintana Roo,Benito Juárez,-86.8348,21.1995,Robo de hidrocarburo
+934,2025-01-31,00:49:05,Lara Medina Carlos Mauricio,23,Ciudad de México,Gustavo A. Madero,-99.1173,19.4949,Robo a transeúnte
+935,2025-08-09,13:55:28,Vázquez Méndez Ramón,67,Coahuila,Torreón,-103.4023,25.5651,Fraude
+936,2025-06-23,09:19:24,Espinosa Cabrera Marco Antonio Gustavo,38,Estado de México,Ecatepec de Morelos,-99.0444,19.6337,Violencia intrafamiliar
+937,2025-10-09,16:28:21,Cabrera Gutiérrez Mauricio Guillermo,22,Ciudad de México,Iztapalapa,-99.0995,19.3383,Violencia intrafamiliar
+938,2025-11-07,18:05:18,Díaz Pérez Nancy,65,Guanajuato,Irapuato,-101.3605,20.7178,Daño a propiedad ajena
+939,2025-02-26,07:42:50,Solis Vega Camila,71,Quintana Roo,Solidaridad,-87.0664,20.667,Daño a propiedad ajena
+940,2025-09-22,22:36:18,Gutiérrez Montes Ximena,59,Estado de México,Ecatepec de Morelos,-99.0761,19.6348,Narcomenudeo
+941,2025-11-05,15:40:40,Ríos Mendoza Salvador Enrique,76,Sonora,Cajeme,-109.9455,27.489,Portación ilegal de arma
+942,2025-05-24,09:02:26,Sares Nava Santiago Gustavo,55,Chihuahua,Chihuahua,-106.1134,28.5975,Robo de vehículo
+943,2025-08-13,18:56:50,Vega Montes Paola Lorena,75,Guanajuato,Celaya,-100.8294,20.5514,Defraudación fiscal
+944,2025-01-28,04:43:19,Solis Valdez Leonardo,79,Baja California,Tijuana,-116.9561,32.5494,Toma de caseta
+945,2025-03-28,11:45:59,Martínez Romero Javier,37,Baja California,Mexicali,-115.4893,32.6929,Acoso
+946,2025-02-14,12:33:31,Carrillo Domínguez Óscar Jorge,54,Baja California,Mexicali,-115.4917,32.6263,Secuestro
+947,2025-01-27,12:50:47,Gutiérrez Cervantes Lilia,39,Puebla,Puebla,-98.2785,19.0364,Acoso
+948,2025-05-19,14:56:32,Domínguez Maldonado Mario Santiago,62,Jalisco,Zapopan,-103.3995,20.7175,Narcomenudeo
+949,2025-12-10,04:52:16,Carrillo Aguilar José Luis,43,Baja California,Ensenada,-116.5652,31.8641,Toma de caseta
+950,2025-12-28,16:13:47,Hernández Gutiérrez Carolina Andrea,56,Tabasco,Centro,-92.9635,17.9807,Narcomenudeo
+951,2025-02-23,05:03:29,Salazar Reyes Leticia,60,Michoacán,Morelia,-101.2485,19.6634,Robo de hidrocarburo
+952,2025-07-09,15:11:48,Salazar Padilla Erika,76,Tamaulipas,Reynosa,-98.2401,26.1084,Robo de hidrocarburo
+953,2025-06-11,04:09:16,García Peña Leticia Martha,60,Ciudad de México,Cuauhtémoc,-99.1267,19.4092,Robo a transeúnte
+954,2025-03-26,23:38:13,Moreno Jiménez Óscar,57,Veracruz,Veracruz,-96.1291,19.1669,Extorsión
+955,2025-05-13,17:49:53,Gutiérrez Gutiérrez Óscar,41,Baja California,Ensenada,-116.6078,31.836,Robo a transeúnte
+956,2025-05-01,18:14:14,Orozco Orozco Gonzalo Armando,44,Chihuahua,Juárez,-106.4422,31.6563,Robo de hidrocarburo
+957,2025-03-28,06:47:44,Padilla Salazar Antonio,57,Sonora,Hermosillo,-110.9153,29.0739,Secuestro
+958,2025-01-22,03:46:39,Orozco Torres Alejandro,44,Oaxaca,Oaxaca de Juárez,-96.6891,17.0797,Robo de vehículo
+959,2025-01-28,14:57:50,Mendoza Moreno Aldo,20,Guerrero,Acapulco de Juárez,-99.8737,16.8418,Extorsión
+960,2025-12-09,23:43:46,Torres Padilla Luis,80,Puebla,Puebla,-98.2187,19.0443,Desaparición forzada
+961,2025-01-04,06:23:35,Medina Torres Mariana,67,Chiapas,Tuxtla Gutiérrez,-93.0685,16.7798,Portación ilegal de arma
+962,2025-11-02,11:03:07,Moreno Hernández Beatriz,48,Sonora,Cajeme,-109.8962,27.4416,Violencia intrafamiliar
+963,2025-04-20,19:13:55,Carrillo Velázquez Verónica,71,Baja California,Tijuana,-117.0258,32.494,Secuestro
+964,2025-12-11,07:08:35,Guerrero Medina Manuel,50,Baja California,Tijuana,-117.0155,32.4555,Toma de caseta
+965,2025-12-22,22:39:11,Meza Luna Ismael Gustavo,28,Estado de México,Naucalpan de Juárez,-99.2314,19.4404,Toma de caseta
+966,2025-01-04,16:09:20,Orozco Espinosa Diego,36,Nuevo León,Guadalupe,-100.2106,25.7132,Robo a negocio
+967,2025-04-03,14:34:52,Meza Ramos Erika Leticia,42,Ciudad de México,Cuauhtémoc,-99.1248,19.4428,Violencia intrafamiliar
+968,2025-08-07,22:22:07,Ríos Lara Manuel,63,Guanajuato,Celaya,-100.828,20.5434,Toma de caseta
+969,2025-09-03,21:19:17,Sánchez Valdez Margarita Esperanza,27,Estado de México,Ecatepec de Morelos,-98.9951,19.6156,Defraudación fiscal
+970,2025-03-28,02:29:23,García Méndez Gustavo,75,Jalisco,Zapopan,-103.4189,20.689,Robo a transeúnte
+971,2025-08-15,23:51:44,Velázquez Soto Gonzalo,60,Jalisco,Puerto Vallarta,-105.2703,20.6598,Portación ilegal de arma
+972,2025-10-10,11:37:03,Morales Velázquez Gonzalo Felipe,53,Ciudad de México,Gustavo A. Madero,-99.1042,19.5104,Toma de caseta
+973,2025-11-21,08:00:10,Salazar Gómez Miriam Rosa,64,Baja California,Mexicali,-115.5014,32.6597,Portación ilegal de arma
+974,2025-09-01,06:45:02,Ríos Mendoza Gabriela Norma,20,Michoacán,Morelia,-101.1777,19.6921,Violencia intrafamiliar
+975,2025-05-02,19:47:12,Vargas Vega Salvador Salvador,67,Baja California,Mexicali,-115.4924,32.6843,Robo de vehículo
+976,2025-06-15,17:38:51,Orozco Soto Paulina Margarita,38,Guanajuato,Celaya,-100.8782,20.5002,Acoso
+977,2025-11-05,15:36:51,Estrada Salazar Ximena,25,Guanajuato,Irapuato,-101.3768,20.6811,Extorsión
+978,2025-12-07,11:26:06,Cruz Cárdenas Rodrigo Antonio,77,Jalisco,Puerto Vallarta,-105.2449,20.6637,Daño a propiedad ajena
+979,2025-08-04,19:07:01,Medina Méndez Diana,80,Tamaulipas,Reynosa,-98.3194,26.0657,Secuestro
+980,2025-05-23,09:30:38,Gómez Orozco Mario Javier,18,Baja California,Tijuana,-116.9499,32.5365,Defraudación fiscal
+981,2025-05-18,01:16:10,Cabrera Morales Brenda Adriana,69,Ciudad de México,Gustavo A. Madero,-99.0857,19.5294,Toma de caseta
+982,2025-09-23,06:53:52,Méndez López Yadira Liliana,23,Guanajuato,Irapuato,-101.3346,20.6707,Fraude
+983,2025-08-30,17:32:36,Gómez Ruiz Jesús Jorge,78,Chihuahua,Juárez,-106.43,31.7024,Portación ilegal de arma
+984,2025-12-12,19:11:27,Orozco Espinosa Irma Lilia,28,Michoacán,Uruapan,-102.0567,19.3802,Portación ilegal de arma
+985,2025-09-09,06:57:49,Cruz Ramírez Paola Elizabeth,44,Baja California,Ensenada,-116.5863,31.8461,Portación ilegal de arma
+986,2025-09-06,06:46:03,Solis Jiménez Iván,69,Oaxaca,Oaxaca de Juárez,-96.7143,17.095,Narcomenudeo
+987,2025-01-12,12:23:51,Peña Jiménez Ramón David,39,Sinaloa,Culiacán,-107.4104,24.8251,Robo de vehículo
+988,2025-09-30,16:38:01,Domínguez Torres Guadalupe Margarita,33,Campeche,Campeche,-90.5012,19.8333,Robo a casa habitación
+989,2025-01-15,17:51:21,Velázquez Vargas Héctor,45,Baja California,Mexicali,-115.4501,32.6325,Robo de hidrocarburo
+990,2025-01-06,05:15:48,Morales Cárdenas Josefina,67,Querétaro,Querétaro,-100.3301,20.5989,Robo a transeúnte
+991,2025-07-27,02:43:40,Nava Ramírez Adriana,69,Oaxaca,Oaxaca de Juárez,-96.7056,17.0725,Portación ilegal de arma
+992,2025-10-10,13:25:32,Salazar Vargas Diana,80,Guanajuato,Celaya,-100.8615,20.525,Violencia intrafamiliar
+993,2025-03-04,00:14:40,Vega Gómez Juan Carlos,29,Coahuila,Saltillo,-100.9874,25.4436,Defraudación fiscal
+994,2025-10-16,23:23:56,Rosales García Gloria,79,Baja California,Mexicali,-115.3933,32.6039,Defraudación fiscal
+995,2025-01-03,19:55:53,Rosales Cabrera Jesús Salvador,49,Nuevo León,Guadalupe,-100.2105,25.6748,Desaparición forzada
+996,2025-03-15,11:56:34,Lara Espinosa Gabriel Manuel,71,Jalisco,Guadalajara,-103.3137,20.7013,Amenazas
+997,2025-07-08,10:02:15,Guerrero Velázquez Benjamín,32,Yucatán,Mérida,-89.5806,20.9646,Fraude
+998,2025-11-04,16:55:07,Rodríguez Carrillo Gloria,50,Sinaloa,Culiacán,-107.3817,24.8114,Homicidio
+999,2025-04-17,18:11:14,Soto Soto Claudia Rosa,40,Jalisco,Zapopan,-103.4148,20.7752,Robo a casa habitación
+1000,2025-08-27,16:49:27,Mendoza Aguilar Diego Guillermo,71,Coahuila,Saltillo,-101.0291,25.3827,Robo de hidrocarburo
